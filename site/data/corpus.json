@@ -1,0 +1,384 @@
+[
+  {
+    "id": "en-fifteen",
+    "lang": "en",
+    "reference": "Fifteen.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "15"
+    ],
+    "context": "Which number did you hear?",
+    "voice": "en-us",
+    "audio": "audio/en-fifteen.flac",
+    "seconds": 0.9479375,
+    "sha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f"
+  },
+  {
+    "id": "en-fifty",
+    "lang": "en",
+    "reference": "Fifty.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "50"
+    ],
+    "context": "Which number did you hear?",
+    "voice": "en-us",
+    "audio": "audio/en-fifty.flac",
+    "seconds": 0.88325,
+    "sha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc"
+  },
+  {
+    "id": "en-wrong",
+    "lang": "en",
+    "reference": "Five.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "5"
+    ],
+    "context": "What is two plus two?",
+    "voice": "en-us",
+    "intentionalWrongAnswer": true,
+    "audio": "audio/en-wrong.flac",
+    "seconds": 0.8791875,
+    "sha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0"
+  },
+  {
+    "id": "en-time",
+    "lang": "en",
+    "reference": "Quarter past three.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "3:15",
+      "03:15"
+    ],
+    "context": "What time is it?",
+    "voice": "en-us",
+    "audio": "audio/en-time.flac",
+    "seconds": 1.6195,
+    "sha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073"
+  },
+  {
+    "id": "en-moon",
+    "lang": "en",
+    "reference": "No, the Moon reflects sunlight.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [],
+    "context": "Does the Moon make its own light?",
+    "voice": "en-us",
+    "audio": "audio/en-moon.flac",
+    "seconds": 2.5791875,
+    "sha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf"
+  },
+  {
+    "id": "en-game",
+    "lang": "en",
+    "reference": "Turn left at the red gate.",
+    "category": "game",
+    "source": "synthetic",
+    "accept": [],
+    "context": "Give a movement command.",
+    "voice": "en-us",
+    "audio": "audio/en-game.flac",
+    "seconds": 1.975375,
+    "sha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672"
+  },
+  {
+    "id": "de-vierzehn",
+    "lang": "de",
+    "reference": "Vierzehn.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "14"
+    ],
+    "context": "Welche Zahl hast du gehört?",
+    "voice": "de",
+    "audio": "audio/de-vierzehn.flac",
+    "seconds": 1.0216875,
+    "sha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22"
+  },
+  {
+    "id": "de-vierzig",
+    "lang": "de",
+    "reference": "Vierzig.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "40"
+    ],
+    "context": "Welche Zahl hast du gehört?",
+    "voice": "de",
+    "audio": "audio/de-vierzig.flac",
+    "seconds": 0.987,
+    "sha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49"
+  },
+  {
+    "id": "de-wrong",
+    "lang": "de",
+    "reference": "Fünf.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "5"
+    ],
+    "context": "Was ist zwei plus zwei?",
+    "voice": "de",
+    "intentionalWrongAnswer": true,
+    "audio": "audio/de-wrong.flac",
+    "seconds": 0.77175,
+    "sha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a"
+  },
+  {
+    "id": "de-time",
+    "lang": "de",
+    "reference": "Halb vier.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "3:30",
+      "03:30"
+    ],
+    "context": "Wie spät ist es?",
+    "voice": "de",
+    "audio": "audio/de-time.flac",
+    "seconds": 1.129625,
+    "sha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2"
+  },
+  {
+    "id": "de-moon",
+    "lang": "de",
+    "reference": "Nein, der Mond reflektiert das Sonnenlicht.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [],
+    "context": "Leuchtet der Mond von selbst?",
+    "voice": "de",
+    "audio": "audio/de-moon.flac",
+    "seconds": 3.0263125,
+    "sha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3"
+  },
+  {
+    "id": "de-game",
+    "lang": "de",
+    "reference": "Bieg am roten Tor links ab.",
+    "category": "game",
+    "source": "synthetic",
+    "accept": [],
+    "context": "Gib einen Bewegungsbefehl.",
+    "voice": "de",
+    "audio": "audio/de-game.flac",
+    "seconds": 2.1858125,
+    "sha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478"
+  },
+  {
+    "id": "fr-treize",
+    "lang": "fr",
+    "reference": "Treize.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "13"
+    ],
+    "context": "Quel nombre as-tu entendu ?",
+    "voice": "fr-fr",
+    "audio": "audio/fr-treize.flac",
+    "seconds": 0.8366875,
+    "sha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2"
+  },
+  {
+    "id": "fr-seize",
+    "lang": "fr",
+    "reference": "Seize.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "16"
+    ],
+    "context": "Quel nombre as-tu entendu ?",
+    "voice": "fr-fr",
+    "audio": "audio/fr-seize.flac",
+    "seconds": 0.759875,
+    "sha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb"
+  },
+  {
+    "id": "fr-wrong",
+    "lang": "fr",
+    "reference": "Cinq.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "5"
+    ],
+    "context": "Combien font deux plus deux ?",
+    "voice": "fr-fr",
+    "intentionalWrongAnswer": true,
+    "audio": "audio/fr-wrong.flac",
+    "seconds": 0.721125,
+    "sha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645"
+  },
+  {
+    "id": "fr-time",
+    "lang": "fr",
+    "reference": "Trois heures et quart.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "3 h 15",
+      "3:15",
+      "03:15"
+    ],
+    "context": "Quelle heure est-il ?",
+    "voice": "fr-fr",
+    "audio": "audio/fr-time.flac",
+    "seconds": 1.3679375,
+    "sha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4"
+  },
+  {
+    "id": "fr-moon",
+    "lang": "fr",
+    "reference": "Non, la Lune renvoie la lumière du Soleil.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [],
+    "context": "La Lune produit-elle sa propre lumière ?",
+    "voice": "fr-fr",
+    "audio": "audio/fr-moon.flac",
+    "seconds": 2.7049375,
+    "sha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff"
+  },
+  {
+    "id": "fr-game",
+    "lang": "fr",
+    "reference": "Tourne à gauche devant la porte rouge.",
+    "category": "game",
+    "source": "synthetic",
+    "accept": [],
+    "context": "Donne un ordre de déplacement.",
+    "voice": "fr-fr",
+    "audio": "audio/fr-game.flac",
+    "seconds": 2.16425,
+    "sha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345"
+  },
+  {
+    "id": "es-dos",
+    "lang": "es",
+    "reference": "Dos.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "2"
+    ],
+    "context": "¿Qué número has oído?",
+    "voice": "es",
+    "audio": "audio/es-dos.flac",
+    "seconds": 0.6991875,
+    "sha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5"
+  },
+  {
+    "id": "es-doce",
+    "lang": "es",
+    "reference": "Doce.",
+    "category": "basics",
+    "source": "synthetic",
+    "accept": [
+      "12"
+    ],
+    "context": "¿Qué número has oído?",
+    "voice": "es",
+    "audio": "audio/es-doce.flac",
+    "seconds": 0.73575,
+    "sha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f"
+  },
+  {
+    "id": "es-wrong",
+    "lang": "es",
+    "reference": "Cinco.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "5"
+    ],
+    "context": "¿Cuánto es dos más dos?",
+    "voice": "es",
+    "intentionalWrongAnswer": true,
+    "audio": "audio/es-wrong.flac",
+    "seconds": 0.8625625,
+    "sha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c"
+  },
+  {
+    "id": "es-time",
+    "lang": "es",
+    "reference": "Las tres y cuarto.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [
+      "3:15",
+      "03:15"
+    ],
+    "context": "¿Qué hora es?",
+    "voice": "es",
+    "audio": "audio/es-time.flac",
+    "seconds": 1.4733125,
+    "sha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413"
+  },
+  {
+    "id": "es-moon",
+    "lang": "es",
+    "reference": "No, la Luna refleja la luz del Sol.",
+    "category": "education",
+    "source": "synthetic",
+    "accept": [],
+    "context": "¿La Luna produce su propia luz?",
+    "voice": "es",
+    "audio": "audio/es-moon.flac",
+    "seconds": 2.7776875,
+    "sha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df"
+  },
+  {
+    "id": "es-game",
+    "lang": "es",
+    "reference": "Gira a la izquierda en la puerta roja.",
+    "category": "game",
+    "source": "synthetic",
+    "accept": [],
+    "context": "Da una orden de movimiento.",
+    "voice": "es",
+    "audio": "audio/es-game.flac",
+    "seconds": 2.6149375,
+    "sha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8"
+  },
+  {
+    "id": "en-human-seven",
+    "lang": "en",
+    "reference": "Seven.",
+    "category": "basics",
+    "source": "adult",
+    "accept": [
+      "7"
+    ],
+    "context": "Which digit did the speaker say?",
+    "credit": "AudioMNIST, speaker 01, MIT",
+    "sourceUrl": "https://raw.githubusercontent.com/soerenab/AudioMNIST/630d7dab4c040882834de6fa21baf9a60372accd/data/01/7_01_0.wav",
+    "sourceSha256": "349bf12df1736c8d19a8beb0ac03d630dda77bd43cd1e972ba18ca3c68029b3a",
+    "audio": "audio/en-human-seven.flac",
+    "seconds": 0.6400625,
+    "sha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca"
+  },
+  {
+    "id": "en-silence",
+    "lang": "en",
+    "reference": "",
+    "category": "control",
+    "source": "silence",
+    "accept": [],
+    "context": "Wait without saying anything.",
+    "audio": "audio/en-silence.flac",
+    "seconds": 2.0,
+    "sha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7"
+  }
+]

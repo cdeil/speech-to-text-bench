@@ -1,0 +1,107 @@
+{
+  "dateUTC" : "2026-11-29",
+  "hardware" : "Apple M5 Pro",
+  "locale" : "en-US",
+  "os" : "Version 27.2.1 (Build 26B131)",
+  "physicalMemoryBytes" : 25769803776,
+  "rows" : [
+    {
+      "durationSeconds" : 0.9479375,
+      "finalSegments" : [
+        "15."
+      ],
+      "id" : "en-fifteen",
+      "reference" : "Fifteen.",
+      "sha256" : "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+      "source" : "synthetic",
+      "transcript" : "15.",
+      "wallSeconds" : 0.1713231250178069
+    },
+    {
+      "durationSeconds" : 0.88325,
+      "finalSegments" : [
+        "50."
+      ],
+      "id" : "en-fifty",
+      "reference" : "Fifty.",
+      "sha256" : "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+      "source" : "synthetic",
+      "transcript" : "50.",
+      "wallSeconds" : 0.03997699997853488
+    },
+    {
+      "durationSeconds" : 0.8791875,
+      "finalSegments" : [
+        "I..."
+      ],
+      "id" : "en-wrong",
+      "reference" : "Five.",
+      "sha256" : "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+      "source" : "synthetic",
+      "transcript" : "I...",
+      "wallSeconds" : 0.04117554164258763
+    },
+    {
+      "durationSeconds" : 1.6195,
+      "finalSegments" : [
+        "Quarter past three."
+      ],
+      "id" : "en-time",
+      "reference" : "Quarter past three.",
+      "sha256" : "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+      "source" : "synthetic",
+      "transcript" : "Quarter past three.",
+      "wallSeconds" : 0.046584124967921525
+    },
+    {
+      "durationSeconds" : 2.5791875,
+      "finalSegments" : [
+        "No, the moon is like sunlight."
+      ],
+      "id" : "en-moon",
+      "reference" : "No, the Moon reflects sunlight.",
+      "sha256" : "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+      "source" : "synthetic",
+      "transcript" : "No, the moon is like sunlight.",
+      "wallSeconds" : 0.05417416669661179
+    },
+    {
+      "durationSeconds" : 1.975375,
+      "finalSegments" : [
+        "Turn left after the round gate."
+      ],
+      "id" : "en-game",
+      "reference" : "Turn left at the red gate.",
+      "sha256" : "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+      "source" : "synthetic",
+      "transcript" : "Turn left after the round gate.",
+      "wallSeconds" : 0.051358458294998854
+    },
+    {
+      "durationSeconds" : 0.6400625,
+      "finalSegments" : [
+        "Seven."
+      ],
+      "id" : "en-human-seven",
+      "reference" : "Seven.",
+      "sha256" : "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+      "source" : "adult",
+      "transcript" : "Seven.",
+      "wallSeconds" : 0.03814195835730061
+    },
+    {
+      "durationSeconds" : 2,
+      "finalSegments" : [
+
+      ],
+      "id" : "en-silence",
+      "reference" : "",
+      "sha256" : "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+      "source" : "silence",
+      "transcript" : "",
+      "wallSeconds" : 0.03659129166044295
+    }
+  ],
+  "runtime" : "Local SpeechAnalyzer + SpeechTranscriber on macOS; final output only; one pass per file.",
+  "timing" : "Wall time includes AVAudioFile open, fresh analyzer and request, and all final results. Shared OS services can stay warm. No microphone, prompted context, asset download, or cloud recognition."
+}
