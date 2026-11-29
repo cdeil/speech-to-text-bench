@@ -1,6 +1,6 @@
 # Choosing speech recognition for learning apps
 
-For a school app, begin with **push-to-talk and a visible transcript the learner can correct**. Try the platform's on-device recognizer first in a native app. For one controllable implementation across web, iOS and Android, try MediaPipe with Parakeet. For an offline desktop tutor, Whisper Large v3 Turbo is the strongest of the five tested configurations on the bench’s short recordings. Turbo reproduced six of seven spoken English answers and only two of six German ones, making a separate German acceptance test essential. The November 29, 2026 bench contains synthetic and adult speech. It cannot tell a teacher how well any model recognizes a child. ([Measurements](../site/data/runs.json) · [Corpus and credits](../research/corpus.md) · [MediaPipe](https://developers.google.com/edge/mediapipe/solutions/audio/audio_transcriber/index))
+For a school app, begin with **push-to-talk and a visible transcript the learner can correct**. Try the platform's on-device recognizer first in a native app. For one controllable implementation across web, iOS and Android, try MediaPipe with Parakeet. For an offline desktop tutor, Whisper Large v3 Turbo is the strongest of the six tested configurations on the bench’s short recordings. Turbo reproduced six of seven spoken English answers and only two of six German ones, making a separate German acceptance test essential. The November 29, 2026 bench contains synthetic and adult speech. It cannot tell a teacher how well any model recognizes a child. ([Measurements](../site/data/runs.json) · [Corpus and credits](../research/corpus.md) · [MediaPipe](https://developers.google.com/edge/mediapipe/solutions/audio/audio_transcriber/index))
 
 ## Native services save app space when a language is installed
 
@@ -16,17 +16,20 @@ On the same Mac, the Parakeet INT8 browser run in Firefox matched 9 of 25 spoken
 
 ## The fastest recognizer and the most faithful serve different needs
 
-Five MLX configurations heard the same **26 clips, totaling 38.36 seconds** on an Apple M5 Pro. A whole-answer match allows documented equivalents such as “15” for “fifteen.” Word error rate (WER) uses the 80 spoken reference words. Timings below start after the complete audio is available. Model loading took another 0.44–1.32 seconds with files already downloaded. ([Method](../research/method.md) · [Raw transcripts and timings](../site/data/runs.json))
+Six MLX configurations heard the same **26 clips, totaling 38.36 seconds** on an Apple M5 Pro. A whole-answer match allows documented equivalents such as “15” for “fifteen.” Word error rate (WER) uses the 80 spoken reference words. Timings below start after the complete audio is available. Model loading took another 0.44–1.32 seconds with files already downloaded. ([Method](../research/method.md) · [Raw transcripts and timings](../site/data/runs.json))
 
 | Recognizer | Whole answers | WER | Median decode | Local bundle |
 | --- | ---: | ---: | ---: | ---: |
 | Whisper Large v3 Turbo | 13/25 | 32.5% | 191 ms | 1,619 MB |
 | Parakeet TDT v3 | 10/25 | 42.5% | 25 ms | 2,509 MB |
+| NVIDIA Nemotron Unified ASR 0.6B, BF16 | 9/25 | 37.5% | 20 ms | 1,254 MB |
 | Qwen3-ASR 0.6B, 4-bit | 6/25 | 46.3% | 52 ms | 713 MB |
 | Whisper Base | 4/25 | 73.8% | 54 ms | 148 MB |
 | Whisper Tiny | 3/25 | 66.3% | 49 ms | 79 MB |
 
-Turbo matched five of six Spanish answers. All five recognizers missed a complete match on each French fixture. Turbo invented “Thank you.” on digital silence, Qwen returned “The.”, and the other three returned empty text. For a game, count wrong directions, missed commands and activations on background speech. For a tutor, preserve exactly what the student said, including a mathematically wrong answer. Display partial recognition as feedback and act on the finalized transcript. ([Raw transcripts](../site/data/runs.json) · [Scoring](../site/metrics.js) · [Speech Commands evaluation design](https://arxiv.org/abs/1804.03209))
+Nemotron matched 5/7 English, 2/6 German, 0/6 French and 2/6 Spanish answers. It preserved the German science answer about reflected sunlight, and returned an empty transcript for both the adult saying “seven” and the silence control. We used full-utterance decoding with a known language. The published streaming modes need separate tests of partial results and endpoint latency. [NVIDIA model card](https://huggingface.co/nvidia/nemotron-labs-unified-asr-0.6b) · [Measured BF16 checkpoint](https://huggingface.co/mlx-community/nemotron-labs-unified-asr-0.6b-bf16/tree/bd8075b880acf9884ea05570be5152dc81fd6833)
+
+Turbo matched five of six Spanish answers. All six recognizers missed a complete match on each French fixture. Turbo invented “Thank you.” on digital silence, Qwen returned “The.”, and the other four returned empty text. For a game, count wrong directions, missed commands and activations on background speech. For a tutor, preserve exactly what the student said, including a mathematically wrong answer. Display partial recognition as feedback and act on the finalized transcript. ([Raw transcripts](../site/data/runs.json) · [Scoring](../site/metrics.js) · [Speech Commands evaluation design](https://arxiv.org/abs/1804.03209))
 
 ## Child speech needs its own acceptance test
 

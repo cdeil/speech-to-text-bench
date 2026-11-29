@@ -56,6 +56,12 @@ MODELS = {
         "mlx-community/parakeet-tdt-0.6b-v3",
         "ed2b7e8c15f9aaa0b5772e2efb986255eaef7e15",
     ),
+    "nemotron-unified": (
+        "Nemotron Unified ASR 0.6B · BF16",
+        "nemotron_asr",
+        "mlx-community/nemotron-labs-unified-asr-0.6b-bf16",
+        "bd8075b880acf9884ea05570be5152dc81fd6833",
+    ),
     "qwen3-asr": (
         "Qwen3-ASR 0.6B · 4-bit",
         "qwen3_asr",
@@ -136,6 +142,8 @@ def run(engine):
                 "temperature": 0.0,
                 "condition_on_previous_text": False,
             }
+        elif family == "nemotron_asr":
+            options = {"language": clip["lang"]}
         elif family == "qwen3_asr":
             # Qwen's trained language prefix takes a full English language name.
             options = {

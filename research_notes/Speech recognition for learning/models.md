@@ -25,7 +25,7 @@ The original Whisper training corpus and speaker-level consent records are unava
 
 ### Takeaway
 
-Whisper Large v3 Turbo preserved 13 of 25 spoken answers under the bench's published accepted spellings. Parakeet preserved ten and returned final text fastest. Turbo and Qwen each emitted words on the digital-silence control. [Raw runs and per-clip hashes](../../site/data/runs.json) · [Answer scoring](../../site/metrics.js)
+Whisper Large v3 Turbo preserved 13 of 25 spoken answers under the bench's published accepted spellings. Parakeet preserved ten and had the shortest total decode time. Nemotron preserved nine and had the lowest median decode time (20.3 ms). Its first decode took 698 ms. Turbo and Qwen each emitted words on the digital-silence control. [Raw runs and per-clip hashes](../../site/data/runs.json) · [Answer scoring](../../site/metrics.js)
 
 ### Cited findings
 
@@ -33,11 +33,12 @@ Whisper Large v3 Turbo preserved 13 of 25 spoken answers under the bench's publi
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Whisper Large v3 Turbo | 13/25 | 32.5% | 1,618.6 | 1,784.3 | 0.56 | 191.1 |
 | Parakeet TDT v3 | 10/25 | 42.5% | 2,509.0 | 2,235.2 | 0.89 | 24.7 |
+| Nemotron Unified ASR 0.6B, BF16 | 9/25 | 37.5% | 1,253.9 | 2,507.4 | 0.96 | 20.3 |
 | Qwen3-ASR 0.6B, 4-bit | 6/25 | 46.3% | 712.8 | 888.6 | 0.55 | 51.9 |
 | Whisper Base | 4/25 | 73.8% | 148.1 | 308.2 | 0.44 | 53.6 |
 | Whisper Tiny | 3/25 | 66.3% | 78.8 | 256.0 | 1.32 | 48.7 |
 
-The five models each received the same 26 clips as 16 kHz mono PCM in a fresh process on an M5 Pro. WER uses the spoken fixtures' 80 reference words. The accepted-answer score also allows documented variants such as digits for spelled numbers. Timings include the first decode, feature extraction and recognition. They exclude model download, file decoding, recording time and end-of-speech detection. Bundle and RSS figures use decimal MB. The JSON records the MLX allocator peak separately. [Corpus](../../site/data/corpus.json) · [Measurements](../../site/data/runs.json) · [Scoring](../../site/metrics.js)
+The six models each received the same 26 clips as 16 kHz mono PCM in a fresh process on an M5 Pro. WER uses the spoken fixtures' 80 reference words. The accepted-answer score also allows documented variants such as digits for spelled numbers. Timings include the first decode, feature extraction and recognition. They exclude model download, file decoding, recording time and end-of-speech detection. Bundle and RSS figures use decimal MB. The JSON records the MLX allocator peak separately. [Corpus](../../site/data/corpus.json) · [Measurements](../../site/data/runs.json) · [Scoring](../../site/metrics.js)
 
 ### Inferences
 
