@@ -1,6 +1,10 @@
 # Speech-to-text bench
 
-A local-first speech recognition bench for learning apps and games. Listen to the same short answer, see exactly what each recognizer returned, and compare recognition errors, speed, memory and download size. **English and German are the primary languages. French and Spanish are also covered.** The [text-to-speech sister project](https://christophdeil.com/text-to-speech-bench/) explores the opposite direction.
+A local-first speech recognition bench for learning apps and games. Listen to the same short answer, see exactly what each recognizer returned, and compare recognition errors, speed, memory and download size. **English and German are the primary languages. French and Spanish are also covered.**
+
+[Open the speech-to-text bench](https://christophdeil.com/speech-to-text-bench/).
+
+For the other half of a spoken lesson, the **Text-to-speech bench** compares voices that read questions and game dialogue aloud. [Listen to the voices](https://christophdeil.com/text-to-speech-bench/) · [Browse the companion repository](https://github.com/cdeil/text-to-speech-bench)
 
 ## Start here
 
