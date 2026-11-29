@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-29",
+  "browser": "Chrome 158.0.8127.37",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "hardware": "Apple M5 Pro",
+  "model": "onnx-community/whisper-tiny",
+  "revision": "ff4177021cc41f7db950912b73ea4fdf7d01d8e7",
+  "runtime": "Transformers.js 3.7.2, WASM, one thread, q8",
+  "timing": "Per-utterance inference time as shown in the UI, in seconds rounded to 0.01, excluding setup and PCM conversion.",
+  "results": [
+    {
+      "clip": "en-fifteen",
+      "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+      "transcript": "15.",
+      "seconds": 0.9
+    },
+    {
+      "clip": "en-fifty",
+      "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+      "transcript": "15.",
+      "seconds": 0.82
+    },
+    {
+      "clip": "en-wrong",
+      "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+      "transcript": "I'm...",
+      "seconds": 0.82
+    },
+    {
+      "clip": "en-time",
+      "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+      "transcript": "1, 2, 3.",
+      "seconds": 0.88
+    },
+    {
+      "clip": "en-moon",
+      "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+      "transcript": "I mean, with the fact that I'm not a fan of this, I'm not a fan of this.",
+      "seconds": 0.95
+    },
+    {
+      "clip": "en-game",
+      "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+      "transcript": "Turn left to the red gate.",
+      "seconds": 0.87
+    },
+    {
+      "clip": "de-vierzehn",
+      "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+      "transcript": "Vielen Dank!",
+      "seconds": 0.85
+    },
+    {
+      "clip": "de-vierzig",
+      "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+      "transcript": "Fi...",
+      "seconds": 0.84
+    },
+    {
+      "clip": "de-wrong",
+      "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+      "transcript": "(Sie lacht.)",
+      "seconds": 0.86
+    },
+    {
+      "clip": "de-time",
+      "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+      "transcript": "Halt!",
+      "seconds": 0.84
+    },
+    {
+      "clip": "de-moon",
+      "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+      "transcript": "Ein \"demon-reffektiv\" hast man nicht.",
+      "seconds": 0.9
+    },
+    {
+      "clip": "de-game",
+      "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+      "transcript": "Ich bin am besten zu tun.",
+      "seconds": 0.86
+    },
+    {
+      "clip": "fr-treize",
+      "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+      "transcript": "Bonne",
+      "seconds": 0.83
+    },
+    {
+      "clip": "fr-seize",
+      "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+      "transcript": "...",
+      "seconds": 0.83
+    },
+    {
+      "clip": "fr-wrong",
+      "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+      "transcript": "(musique)",
+      "seconds": 0.85
+    },
+    {
+      "clip": "fr-time",
+      "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+      "transcript": "Bonne journée.",
+      "seconds": 0.88
+    },
+    {
+      "clip": "fr-moon",
+      "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+      "transcript": "Et voilà, le lien est plus ok.",
+      "seconds": 0.89
+    },
+    {
+      "clip": "fr-game",
+      "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+      "transcript": "Donc, je te m'en ai pas de la question.",
+      "seconds": 0.91
+    },
+    {
+      "clip": "es-dos",
+      "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+      "transcript": "¡No!",
+      "seconds": 0.85
+    },
+    {
+      "clip": "es-doce",
+      "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+      "transcript": "¡No!",
+      "seconds": 0.86
+    },
+    {
+      "clip": "es-wrong",
+      "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+      "transcript": "¡Claro!",
+      "seconds": 0.86
+    },
+    {
+      "clip": "es-time",
+      "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+      "transcript": "¡Vamos!",
+      "seconds": 0.86
+    },
+    {
+      "clip": "es-moon",
+      "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+      "transcript": "La gente no se puede ser.",
+      "seconds": 0.87
+    },
+    {
+      "clip": "es-game",
+      "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+      "transcript": "Y aquí está el video.",
+      "seconds": 0.87
+    },
+    {
+      "clip": "en-human-seven",
+      "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+      "transcript": "Seven.",
+      "seconds": 0.85
+    },
+    {
+      "clip": "en-silence",
+      "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+      "transcript": "you",
+      "seconds": 0.84
+    }
+  ]
+}

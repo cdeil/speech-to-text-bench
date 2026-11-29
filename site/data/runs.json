@@ -1,0 +1,1364 @@
+[
+  {
+    "id": "whisper-tiny",
+    "name": "Whisper Tiny",
+    "model": "mlx-community/whisper-tiny-asr-fp16",
+    "revision": "77fa3f52b482ec80d086df55f893065a9baab172",
+    "hardware": "Apple M5 Pro",
+    "runtime": "mlx-audio 0.6.5 / MLX 0.32.4",
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "date": "2026-11-29",
+    "modelBytes": 78769952,
+    "weightsBytes": 74385959,
+    "peakRssBytes": 256032768,
+    "peakMlxBytes": 291687930,
+    "loadSeconds": 1.316982,
+    "languageHint": true,
+    "protocol": "Independent full clips, 16 kHz mono PCM. Fresh process per model, cached local weights, first clip includes first-inference cost. Decode, resampling and model loading excluded from per-clip time. No transcript prompt, hotwords or earlier clip context.",
+    "results": [
+      {
+        "clip": "en-fifteen",
+        "transcript": "15",
+        "seconds": 0.050952,
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "pcmSha256": "19a803a26036ca4dd396af4dd5ae23988502528ad8c7c2f922572e7f4de810e0",
+        "duration": 0.9479375
+      },
+      {
+        "clip": "en-fifty",
+        "transcript": "15.",
+        "seconds": 0.039475,
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "pcmSha256": "772c7bb4701249601372ab2329730ff4958201f81e0bd9c52063a620338192cf",
+        "duration": 0.88325
+      },
+      {
+        "clip": "en-wrong",
+        "transcript": "I'm...",
+        "seconds": 0.046878,
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "pcmSha256": "6fa94daf22a9c2d50958e6a17b170fafe9b47c4e3513e142516b70150043b128",
+        "duration": 0.8791875
+      },
+      {
+        "clip": "en-time",
+        "transcript": "Quarter past three.",
+        "seconds": 0.048464,
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "pcmSha256": "630362c251cd330881e99d017fe3ce7c4930e1f067806982b24fce147f296ee6",
+        "duration": 1.6195
+      },
+      {
+        "clip": "en-moon",
+        "transcript": "know the moon reflect sunlight.",
+        "seconds": 0.049557,
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "pcmSha256": "0ed800df12b2bd7305c9917b8ac8c9b21ef697b3fab4708ea161c43a04651607",
+        "duration": 2.5791875
+      },
+      {
+        "clip": "en-game",
+        "transcript": "Turn left to the red gate.",
+        "seconds": 0.043789,
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "pcmSha256": "4070ae8f7248b39284d86de0219a4cac7fe9ec7dd27e3b553408fe06f00fa1dd",
+        "duration": 1.975375
+      },
+      {
+        "clip": "de-vierzehn",
+        "transcript": "Fiechen.",
+        "seconds": 0.041061,
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "pcmSha256": "e744e224ca7b7436e7e1aaa706438cc1e9517911e819a5226dd068dacb6752f5",
+        "duration": 1.0216875
+      },
+      {
+        "clip": "de-vierzig",
+        "transcript": "Fiehrsig.",
+        "seconds": 0.050298,
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "pcmSha256": "474787eb21cbe9efbdbbded5d8c67ac5a55fc844570d179cf886ac748aa4125b",
+        "duration": 0.987
+      },
+      {
+        "clip": "de-wrong",
+        "transcript": "",
+        "seconds": 0.04887,
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "pcmSha256": "fc03ca335259732a92fd4cfd60bdc12e21eb0a5c5c473015e0c3ba360708d1bd",
+        "duration": 0.77175
+      },
+      {
+        "clip": "de-time",
+        "transcript": "Halb fiel",
+        "seconds": 0.040422,
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "pcmSha256": "2b0fc6e6773aac5b607853383c6eede6029192a8ae4794df4201cd600adbd708",
+        "duration": 1.129625
+      },
+      {
+        "clip": "de-moon",
+        "transcript": "Ein, dem Monträffektivt pass morgen nicht.",
+        "seconds": 0.057529,
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "pcmSha256": "238c4a94d11d34412305c0d35109edb497c957ed612407a19d01325b30cde6f8",
+        "duration": 3.0263125
+      },
+      {
+        "clip": "de-game",
+        "transcript": "Wie ich am Portentor link hab.",
+        "seconds": 0.052739,
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "pcmSha256": "36c2342b55c3d5858e5d500167fedb3e9b9c2fef9329db4c05c31c58e466e5c4",
+        "duration": 2.1858125
+      },
+      {
+        "clip": "fr-treize",
+        "transcript": "Ouais.",
+        "seconds": 0.046229,
+        "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+        "pcmSha256": "96eb070e81d33b831de5903dbc47230d2960c95038bf90283ccbf7d2aef2cdef",
+        "duration": 0.8366875
+      },
+      {
+        "clip": "fr-seize",
+        "transcript": "C'est ça ?",
+        "seconds": 0.050537,
+        "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+        "pcmSha256": "77ae47dcfca908ac77b8b15a68084070ecaefd67b1b343ed84fb1693d93bc567",
+        "duration": 0.759875
+      },
+      {
+        "clip": "fr-wrong",
+        "transcript": "...",
+        "seconds": 0.045875,
+        "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+        "pcmSha256": "4be425cfb2e512b4068e4b363dd9b5260e3c47c804fa660921afbeeffb276eb0",
+        "duration": 0.721125
+      },
+      {
+        "clip": "fr-time",
+        "transcript": "Au revoir, mes calmes.",
+        "seconds": 0.052502,
+        "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+        "pcmSha256": "6ed4050951da2a8c172d474ce16d6166ce46156e7c0d3cb87169142dd94d46bc",
+        "duration": 1.3679375
+      },
+      {
+        "clip": "fr-moon",
+        "transcript": "et nous, la lune en va la lumière plus ok.",
+        "seconds": 0.05695,
+        "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+        "pcmSha256": "b2ceb0bc4442d8b43f1e3e3cd3efeb28fb407956dfff45bc69b772028b7011fb",
+        "duration": 2.7049375
+      },
+      {
+        "clip": "fr-game",
+        "transcript": "Tout n'a pas de lochreur dans la porte.",
+        "seconds": 0.058578,
+        "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+        "pcmSha256": "e85c89683d47d34445b13f39b952d8022c00d59a2461f8ca33a0356ae4137bef",
+        "duration": 2.16425
+      },
+      {
+        "clip": "es-dos",
+        "transcript": "¡Dos!",
+        "seconds": 0.041608,
+        "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+        "pcmSha256": "74ca94a1a2f317073ee7283fb51de11ec8b38f31a8d59ace20d9cdf2a0bc58e8",
+        "duration": 0.6991875
+      },
+      {
+        "clip": "es-doce",
+        "transcript": "¡Dóceo!",
+        "seconds": 0.050293,
+        "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+        "pcmSha256": "ceb296891e9b6a03fe51cea3fa1f83697266472d7444bfc2ce76ec4a02ab42be",
+        "duration": 0.73575
+      },
+      {
+        "clip": "es-wrong",
+        "transcript": "¡Sinco!",
+        "seconds": 0.049369,
+        "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+        "pcmSha256": "75c51cebb72ba6fcf604d27a7bc115ab4f73c6e1870f0fdbe6faff276d5ecced",
+        "duration": 0.8625625
+      },
+      {
+        "clip": "es-time",
+        "transcript": "la fresicuardo.",
+        "seconds": 0.042282,
+        "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+        "pcmSha256": "b9a890804cf1816db7e260b6af446b6d5aa8d72f95c7d53aaafa1890168921db",
+        "duration": 1.4733125
+      },
+      {
+        "clip": "es-moon",
+        "transcript": "No, la duda refleja la luz del sol.",
+        "seconds": 0.055447,
+        "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+        "pcmSha256": "45879aa0e2a3fc063afd3b71b1d66ac0537d909290d15b55b89726c8cd217fcd",
+        "duration": 2.7776875
+      },
+      {
+        "clip": "es-game",
+        "transcript": "Y a la izquierda en la vuelta roja.",
+        "seconds": 0.047187,
+        "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+        "pcmSha256": "1e20cf0a3dc6ada0e9e0aed80d1bdb13a02747345fae50db87f3422745f10cc1",
+        "duration": 2.6149375
+      },
+      {
+        "clip": "en-human-seven",
+        "transcript": "7",
+        "seconds": 0.044811,
+        "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+        "pcmSha256": "a42708286799dcfed779ca440bc95c9a3cbef7138c1950fdc0f0e3a89dbdb8cc",
+        "duration": 0.6400625
+      },
+      {
+        "clip": "en-silence",
+        "transcript": "",
+        "seconds": 0.047331,
+        "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+        "pcmSha256": "eec19bc6af0b3b6dfb97a08782c65f4bb3c3203e789a015d2008b0d689ad08be",
+        "duration": 2.0
+      }
+    ]
+  },
+  {
+    "id": "whisper-base",
+    "name": "Whisper Base",
+    "model": "mlx-community/whisper-base-asr-fp16",
+    "revision": "52f819c9c5fa6874a2f14a97112951fc951aa253",
+    "hardware": "Apple M5 Pro",
+    "runtime": "mlx-audio 0.6.5 / MLX 0.32.4",
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "date": "2026-11-29",
+    "modelBytes": 148065824,
+    "weightsBytes": 143676708,
+    "peakRssBytes": 308166656,
+    "peakMlxBytes": 544382178,
+    "loadSeconds": 0.439336,
+    "languageHint": true,
+    "protocol": "Independent full clips, 16 kHz mono PCM. Fresh process per model, cached local weights, first clip includes first-inference cost. Decode, resampling and model loading excluded from per-clip time. No transcript prompt, hotwords or earlier clip context.",
+    "results": [
+      {
+        "clip": "en-fifteen",
+        "transcript": "15",
+        "seconds": 0.054013,
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "pcmSha256": "19a803a26036ca4dd396af4dd5ae23988502528ad8c7c2f922572e7f4de810e0",
+        "duration": 0.9479375
+      },
+      {
+        "clip": "en-fifty",
+        "transcript": "50",
+        "seconds": 0.050972,
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "pcmSha256": "772c7bb4701249601372ab2329730ff4958201f81e0bd9c52063a620338192cf",
+        "duration": 0.88325
+      },
+      {
+        "clip": "en-wrong",
+        "transcript": "I'm",
+        "seconds": 0.052052,
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "pcmSha256": "6fa94daf22a9c2d50958e6a17b170fafe9b47c4e3513e142516b70150043b128",
+        "duration": 0.8791875
+      },
+      {
+        "clip": "en-time",
+        "transcript": "Water past free.",
+        "seconds": 0.054874,
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "pcmSha256": "630362c251cd330881e99d017fe3ce7c4930e1f067806982b24fce147f296ee6",
+        "duration": 1.6195
+      },
+      {
+        "clip": "en-moon",
+        "transcript": "No, the moon reflect sunlight.",
+        "seconds": 0.058431,
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "pcmSha256": "0ed800df12b2bd7305c9917b8ac8c9b21ef697b3fab4708ea161c43a04651607",
+        "duration": 2.5791875
+      },
+      {
+        "clip": "en-game",
+        "transcript": "Turn left at the red gate.",
+        "seconds": 0.058317,
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "pcmSha256": "4070ae8f7248b39284d86de0219a4cac7fe9ec7dd27e3b553408fe06f00fa1dd",
+        "duration": 1.975375
+      },
+      {
+        "clip": "de-vierzehn",
+        "transcript": "410",
+        "seconds": 0.051583,
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "pcmSha256": "e744e224ca7b7436e7e1aaa706438cc1e9517911e819a5226dd068dacb6752f5",
+        "duration": 1.0216875
+      },
+      {
+        "clip": "de-vierzig",
+        "transcript": "Hier sie.",
+        "seconds": 0.045543,
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "pcmSha256": "474787eb21cbe9efbdbbded5d8c67ac5a55fc844570d179cf886ac748aa4125b",
+        "duration": 0.987
+      },
+      {
+        "clip": "de-wrong",
+        "transcript": "...",
+        "seconds": 0.050864,
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "pcmSha256": "fc03ca335259732a92fd4cfd60bdc12e21eb0a5c5c473015e0c3ba360708d1bd",
+        "duration": 0.77175
+      },
+      {
+        "clip": "de-time",
+        "transcript": "Halt, Fie!",
+        "seconds": 0.050188,
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "pcmSha256": "2b0fc6e6773aac5b607853383c6eede6029192a8ae4794df4201cd600adbd708",
+        "duration": 1.129625
+      },
+      {
+        "clip": "de-moon",
+        "transcript": "ein, der Mund effektiert, passen ordentlich.",
+        "seconds": 0.064846,
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "pcmSha256": "238c4a94d11d34412305c0d35109edb497c957ed612407a19d01325b30cde6f8",
+        "duration": 3.0263125
+      },
+      {
+        "clip": "de-game",
+        "transcript": "wie ich am Horten Tor Link habe.",
+        "seconds": 0.062137,
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "pcmSha256": "36c2342b55c3d5858e5d500167fedb3e9b9c2fef9329db4c05c31c58e466e5c4",
+        "duration": 2.1858125
+      },
+      {
+        "clip": "fr-treize",
+        "transcript": "On est...",
+        "seconds": 0.053185,
+        "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+        "pcmSha256": "96eb070e81d33b831de5903dbc47230d2960c95038bf90283ccbf7d2aef2cdef",
+        "duration": 0.8366875
+      },
+      {
+        "clip": "fr-seize",
+        "transcript": "En",
+        "seconds": 0.050865,
+        "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+        "pcmSha256": "77ae47dcfca908ac77b8b15a68084070ecaefd67b1b343ed84fb1693d93bc567",
+        "duration": 0.759875
+      },
+      {
+        "clip": "fr-wrong",
+        "transcript": "Ok",
+        "seconds": 0.05033,
+        "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+        "pcmSha256": "4be425cfb2e512b4068e4b363dd9b5260e3c47c804fa660921afbeeffb276eb0",
+        "duration": 0.721125
+      },
+      {
+        "clip": "fr-time",
+        "transcript": "On va vraiment y'a comme...",
+        "seconds": 0.052755,
+        "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+        "pcmSha256": "6ed4050951da2a8c172d474ce16d6166ce46156e7c0d3cb87169142dd94d46bc",
+        "duration": 1.3679375
+      },
+      {
+        "clip": "fr-moon",
+        "transcript": "",
+        "seconds": 0.071679,
+        "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+        "pcmSha256": "b2ceb0bc4442d8b43f1e3e3cd3efeb28fb407956dfff45bc69b772028b7011fb",
+        "duration": 2.7049375
+      },
+      {
+        "clip": "fr-game",
+        "transcript": "Une adhoshement à fond, aux...",
+        "seconds": 0.054451,
+        "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+        "pcmSha256": "e85c89683d47d34445b13f39b952d8022c00d59a2461f8ca33a0356ae4137bef",
+        "duration": 2.16425
+      },
+      {
+        "clip": "es-dos",
+        "transcript": "¡Bos!",
+        "seconds": 0.054832,
+        "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+        "pcmSha256": "74ca94a1a2f317073ee7283fb51de11ec8b38f31a8d59ace20d9cdf2a0bc58e8",
+        "duration": 0.6991875
+      },
+      {
+        "clip": "es-doce",
+        "transcript": "y lo que es.",
+        "seconds": 0.055821,
+        "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+        "pcmSha256": "ceb296891e9b6a03fe51cea3fa1f83697266472d7444bfc2ce76ec4a02ab42be",
+        "duration": 0.73575
+      },
+      {
+        "clip": "es-wrong",
+        "transcript": "¡Cinco!",
+        "seconds": 0.048208,
+        "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+        "pcmSha256": "75c51cebb72ba6fcf604d27a7bc115ab4f73c6e1870f0fdbe6faff276d5ecced",
+        "duration": 0.8625625
+      },
+      {
+        "clip": "es-time",
+        "transcript": "la secuato.",
+        "seconds": 0.056532,
+        "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+        "pcmSha256": "b9a890804cf1816db7e260b6af446b6d5aa8d72f95c7d53aaafa1890168921db",
+        "duration": 1.4733125
+      },
+      {
+        "clip": "es-moon",
+        "transcript": "la Ura refleja la luz del sol.",
+        "seconds": 0.061562,
+        "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+        "pcmSha256": "45879aa0e2a3fc063afd3b71b1d66ac0537d909290d15b55b89726c8cd217fcd",
+        "duration": 2.7776875
+      },
+      {
+        "clip": "es-game",
+        "transcript": "Y a la izquierda en la puerta roja.",
+        "seconds": 0.056583,
+        "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+        "pcmSha256": "1e20cf0a3dc6ada0e9e0aed80d1bdb13a02747345fae50db87f3422745f10cc1",
+        "duration": 2.6149375
+      },
+      {
+        "clip": "en-human-seven",
+        "transcript": "7",
+        "seconds": 0.051027,
+        "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+        "pcmSha256": "a42708286799dcfed779ca440bc95c9a3cbef7138c1950fdc0f0e3a89dbdb8cc",
+        "duration": 0.6400625
+      },
+      {
+        "clip": "en-silence",
+        "transcript": "",
+        "seconds": 0.050911,
+        "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+        "pcmSha256": "eec19bc6af0b3b6dfb97a08782c65f4bb3c3203e789a015d2008b0d689ad08be",
+        "duration": 2.0
+      }
+    ]
+  },
+  {
+    "id": "whisper-turbo",
+    "name": "Whisper Large v3 Turbo",
+    "model": "mlx-community/whisper-large-v3-turbo-asr-fp16",
+    "revision": "624c19c9af5603fa73b83bce14d4aeea96156d18",
+    "hardware": "Apple M5 Pro",
+    "runtime": "mlx-audio 0.6.5 / MLX 0.32.4",
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "date": "2026-11-29",
+    "modelBytes": 1618633596,
+    "weightsBytes": 1613977443,
+    "peakRssBytes": 1784315904,
+    "peakMlxBytes": 2550382422,
+    "loadSeconds": 0.560507,
+    "languageHint": true,
+    "protocol": "Independent full clips, 16 kHz mono PCM. Fresh process per model, cached local weights, first clip includes first-inference cost. Decode, resampling and model loading excluded from per-clip time. No transcript prompt, hotwords or earlier clip context.",
+    "results": [
+      {
+        "clip": "en-fifteen",
+        "transcript": "15.",
+        "seconds": 0.193645,
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "pcmSha256": "19a803a26036ca4dd396af4dd5ae23988502528ad8c7c2f922572e7f4de810e0",
+        "duration": 0.9479375
+      },
+      {
+        "clip": "en-fifty",
+        "transcript": "50",
+        "seconds": 0.185414,
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "pcmSha256": "772c7bb4701249601372ab2329730ff4958201f81e0bd9c52063a620338192cf",
+        "duration": 0.88325
+      },
+      {
+        "clip": "en-wrong",
+        "transcript": "I am",
+        "seconds": 0.184841,
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "pcmSha256": "6fa94daf22a9c2d50958e6a17b170fafe9b47c4e3513e142516b70150043b128",
+        "duration": 0.8791875
+      },
+      {
+        "clip": "en-time",
+        "transcript": "Quarter past three.",
+        "seconds": 0.190979,
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "pcmSha256": "630362c251cd330881e99d017fe3ce7c4930e1f067806982b24fce147f296ee6",
+        "duration": 1.6195
+      },
+      {
+        "clip": "en-moon",
+        "transcript": "No, the moon reflects sunlight.",
+        "seconds": 0.196761,
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "pcmSha256": "0ed800df12b2bd7305c9917b8ac8c9b21ef697b3fab4708ea161c43a04651607",
+        "duration": 2.5791875
+      },
+      {
+        "clip": "en-game",
+        "transcript": "Turn left at the red gate.",
+        "seconds": 0.198534,
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "pcmSha256": "4070ae8f7248b39284d86de0219a4cac7fe9ec7dd27e3b553408fe06f00fa1dd",
+        "duration": 1.975375
+      },
+      {
+        "clip": "de-vierzehn",
+        "transcript": "14",
+        "seconds": 0.185912,
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "pcmSha256": "e744e224ca7b7436e7e1aaa706438cc1e9517911e819a5226dd068dacb6752f5",
+        "duration": 1.0216875
+      },
+      {
+        "clip": "de-vierzig",
+        "transcript": "Fiertser",
+        "seconds": 0.190958,
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "pcmSha256": "474787eb21cbe9efbdbbded5d8c67ac5a55fc844570d179cf886ac748aa4125b",
+        "duration": 0.987
+      },
+      {
+        "clip": "de-wrong",
+        "transcript": "Zünn.",
+        "seconds": 0.192172,
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "pcmSha256": "fc03ca335259732a92fd4cfd60bdc12e21eb0a5c5c473015e0c3ba360708d1bd",
+        "duration": 0.77175
+      },
+      {
+        "clip": "de-time",
+        "transcript": "Halb 4.",
+        "seconds": 0.190927,
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "pcmSha256": "2b0fc6e6773aac5b607853383c6eede6029192a8ae4794df4201cd600adbd708",
+        "duration": 1.129625
+      },
+      {
+        "clip": "de-moon",
+        "transcript": "Nein, der Mond reflektiert das Sonnenlicht.",
+        "seconds": 0.206733,
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "pcmSha256": "238c4a94d11d34412305c0d35109edb497c957ed612407a19d01325b30cde6f8",
+        "duration": 3.0263125
+      },
+      {
+        "clip": "de-game",
+        "transcript": "Bekan voten doch links ab.",
+        "seconds": 0.201148,
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "pcmSha256": "36c2342b55c3d5858e5d500167fedb3e9b9c2fef9329db4c05c31c58e466e5c4",
+        "duration": 2.1858125
+      },
+      {
+        "clip": "fr-treize",
+        "transcript": "Bien.",
+        "seconds": 0.190256,
+        "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+        "pcmSha256": "96eb070e81d33b831de5903dbc47230d2960c95038bf90283ccbf7d2aef2cdef",
+        "duration": 0.8366875
+      },
+      {
+        "clip": "fr-seize",
+        "transcript": "Et",
+        "seconds": 0.184605,
+        "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+        "pcmSha256": "77ae47dcfca908ac77b8b15a68084070ecaefd67b1b343ed84fb1693d93bc567",
+        "duration": 0.759875
+      },
+      {
+        "clip": "fr-wrong",
+        "transcript": "Suck.",
+        "seconds": 0.182702,
+        "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+        "pcmSha256": "4be425cfb2e512b4068e4b363dd9b5260e3c47c804fa660921afbeeffb276eb0",
+        "duration": 0.721125
+      },
+      {
+        "clip": "fr-time",
+        "transcript": "Toi m'en décar.",
+        "seconds": 0.198846,
+        "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+        "pcmSha256": "6ed4050951da2a8c172d474ce16d6166ce46156e7c0d3cb87169142dd94d46bc",
+        "duration": 1.3679375
+      },
+      {
+        "clip": "fr-moon",
+        "transcript": "Nous, la lune envoie la lumière du soleil.",
+        "seconds": 0.209562,
+        "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+        "pcmSha256": "b2ceb0bc4442d8b43f1e3e3cd3efeb28fb407956dfff45bc69b772028b7011fb",
+        "duration": 2.7049375
+      },
+      {
+        "clip": "fr-game",
+        "transcript": "Tout la gauche devant la ponte rouge.",
+        "seconds": 0.198716,
+        "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+        "pcmSha256": "e85c89683d47d34445b13f39b952d8022c00d59a2461f8ca33a0356ae4137bef",
+        "duration": 2.16425
+      },
+      {
+        "clip": "es-dos",
+        "transcript": "Dos.",
+        "seconds": 0.19075,
+        "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+        "pcmSha256": "74ca94a1a2f317073ee7283fb51de11ec8b38f31a8d59ace20d9cdf2a0bc58e8",
+        "duration": 0.6991875
+      },
+      {
+        "clip": "es-doce",
+        "transcript": "12.",
+        "seconds": 0.187057,
+        "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+        "pcmSha256": "ceb296891e9b6a03fe51cea3fa1f83697266472d7444bfc2ce76ec4a02ab42be",
+        "duration": 0.73575
+      },
+      {
+        "clip": "es-wrong",
+        "transcript": "Cinco.",
+        "seconds": 0.186918,
+        "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+        "pcmSha256": "75c51cebb72ba6fcf604d27a7bc115ab4f73c6e1870f0fdbe6faff276d5ecced",
+        "duration": 0.8625625
+      },
+      {
+        "clip": "es-time",
+        "transcript": "las 3 y cuarto.",
+        "seconds": 0.195042,
+        "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+        "pcmSha256": "b9a890804cf1816db7e260b6af446b6d5aa8d72f95c7d53aaafa1890168921db",
+        "duration": 1.4733125
+      },
+      {
+        "clip": "es-moon",
+        "transcript": "No, la luna refleja la luz del sol.",
+        "seconds": 0.206718,
+        "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+        "pcmSha256": "45879aa0e2a3fc063afd3b71b1d66ac0537d909290d15b55b89726c8cd217fcd",
+        "duration": 2.7776875
+      },
+      {
+        "clip": "es-game",
+        "transcript": "Gira a la izquierda en la puerta roja.",
+        "seconds": 0.208754,
+        "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+        "pcmSha256": "1e20cf0a3dc6ada0e9e0aed80d1bdb13a02747345fae50db87f3422745f10cc1",
+        "duration": 2.6149375
+      },
+      {
+        "clip": "en-human-seven",
+        "transcript": "Seven",
+        "seconds": 0.184469,
+        "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+        "pcmSha256": "a42708286799dcfed779ca440bc95c9a3cbef7138c1950fdc0f0e3a89dbdb8cc",
+        "duration": 0.6400625
+      },
+      {
+        "clip": "en-silence",
+        "transcript": "Thank you.",
+        "seconds": 0.191146,
+        "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+        "pcmSha256": "eec19bc6af0b3b6dfb97a08782c65f4bb3c3203e789a015d2008b0d689ad08be",
+        "duration": 2.0
+      }
+    ]
+  },
+  {
+    "id": "parakeet-v3",
+    "name": "Parakeet TDT 0.6B v3",
+    "model": "mlx-community/parakeet-tdt-0.6b-v3",
+    "revision": "ed2b7e8c15f9aaa0b5772e2efb986255eaef7e15",
+    "hardware": "Apple M5 Pro",
+    "runtime": "mlx-audio 0.6.5 / MLX 0.32.4",
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "date": "2026-11-29",
+    "modelBytes": 2509041541,
+    "weightsBytes": 2508288736,
+    "peakRssBytes": 2235170816,
+    "peakMlxBytes": 2623121704,
+    "loadSeconds": 0.885574,
+    "languageHint": false,
+    "protocol": "Independent full clips, 16 kHz mono PCM. Fresh process per model, cached local weights, first clip includes first-inference cost. Decode, resampling and model loading excluded from per-clip time. No transcript prompt, hotwords or earlier clip context.",
+    "results": [
+      {
+        "clip": "en-fifteen",
+        "transcript": "15",
+        "seconds": 0.254076,
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "pcmSha256": "19a803a26036ca4dd396af4dd5ae23988502528ad8c7c2f922572e7f4de810e0",
+        "duration": 0.9479375
+      },
+      {
+        "clip": "en-fifty",
+        "transcript": "50",
+        "seconds": 0.02599,
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "pcmSha256": "772c7bb4701249601372ab2329730ff4958201f81e0bd9c52063a620338192cf",
+        "duration": 0.88325
+      },
+      {
+        "clip": "en-wrong",
+        "transcript": "I am",
+        "seconds": 0.021777,
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "pcmSha256": "6fa94daf22a9c2d50958e6a17b170fafe9b47c4e3513e142516b70150043b128",
+        "duration": 0.8791875
+      },
+      {
+        "clip": "en-time",
+        "transcript": "Quarter past three.",
+        "seconds": 0.023971,
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "pcmSha256": "630362c251cd330881e99d017fe3ce7c4930e1f067806982b24fce147f296ee6",
+        "duration": 1.6195
+      },
+      {
+        "clip": "en-moon",
+        "transcript": "No, the moon reflects sunlight.",
+        "seconds": 0.028999,
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "pcmSha256": "0ed800df12b2bd7305c9917b8ac8c9b21ef697b3fab4708ea161c43a04651607",
+        "duration": 2.5791875
+      },
+      {
+        "clip": "en-game",
+        "transcript": "Turn left at the red gate.",
+        "seconds": 0.024234,
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "pcmSha256": "4070ae8f7248b39284d86de0219a4cac7fe9ec7dd27e3b553408fe06f00fa1dd",
+        "duration": 1.975375
+      },
+      {
+        "clip": "de-vierzehn",
+        "transcript": "Fear scene.",
+        "seconds": 0.023747,
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "pcmSha256": "e744e224ca7b7436e7e1aaa706438cc1e9517911e819a5226dd068dacb6752f5",
+        "duration": 1.0216875
+      },
+      {
+        "clip": "de-vierzig",
+        "transcript": "Fear six.",
+        "seconds": 0.024698,
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "pcmSha256": "474787eb21cbe9efbdbbded5d8c67ac5a55fc844570d179cf886ac748aa4125b",
+        "duration": 0.987
+      },
+      {
+        "clip": "de-wrong",
+        "transcript": "Function.",
+        "seconds": 0.022542,
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "pcmSha256": "fc03ca335259732a92fd4cfd60bdc12e21eb0a5c5c473015e0c3ba360708d1bd",
+        "duration": 0.77175
+      },
+      {
+        "clip": "de-time",
+        "transcript": "Half fear.",
+        "seconds": 0.024659,
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "pcmSha256": "2b0fc6e6773aac5b607853383c6eede6029192a8ae4794df4201cd600adbd708",
+        "duration": 1.129625
+      },
+      {
+        "clip": "de-moon",
+        "transcript": "Nein, der Mond reflektiert das Sonnenlicht.",
+        "seconds": 0.028744,
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "pcmSha256": "238c4a94d11d34412305c0d35109edb497c957ed612407a19d01325b30cde6f8",
+        "duration": 3.0263125
+      },
+      {
+        "clip": "de-game",
+        "transcript": "Become important or link subject.",
+        "seconds": 0.031156,
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "pcmSha256": "36c2342b55c3d5858e5d500167fedb3e9b9c2fef9329db4c05c31c58e466e5c4",
+        "duration": 2.1858125
+      },
+      {
+        "clip": "fr-treize",
+        "transcript": "Well,",
+        "seconds": 0.023483,
+        "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+        "pcmSha256": "96eb070e81d33b831de5903dbc47230d2960c95038bf90283ccbf7d2aef2cdef",
+        "duration": 0.8366875
+      },
+      {
+        "clip": "fr-seize",
+        "transcript": "And",
+        "seconds": 0.0219,
+        "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+        "pcmSha256": "77ae47dcfca908ac77b8b15a68084070ecaefd67b1b343ed84fb1693d93bc567",
+        "duration": 0.759875
+      },
+      {
+        "clip": "fr-wrong",
+        "transcript": "Sirk.",
+        "seconds": 0.021166,
+        "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+        "pcmSha256": "4be425cfb2e512b4068e4b363dd9b5260e3c47c804fa660921afbeeffb276eb0",
+        "duration": 0.721125
+      },
+      {
+        "clip": "fr-time",
+        "transcript": "Rather make calm.",
+        "seconds": 0.025576,
+        "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+        "pcmSha256": "6ed4050951da2a8c172d474ce16d6166ce46156e7c0d3cb87169142dd94d46bc",
+        "duration": 1.3679375
+      },
+      {
+        "clip": "fr-moon",
+        "transcript": "Non, la lune envoie la lumière du soleil.",
+        "seconds": 0.028181,
+        "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+        "pcmSha256": "b2ceb0bc4442d8b43f1e3e3cd3efeb28fb407956dfff45bc69b772028b7011fb",
+        "duration": 2.7049375
+      },
+      {
+        "clip": "fr-game",
+        "transcript": "Tout na bosche devant la porte à houge.",
+        "seconds": 0.031038,
+        "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+        "pcmSha256": "e85c89683d47d34445b13f39b952d8022c00d59a2461f8ca33a0356ae4137bef",
+        "duration": 2.16425
+      },
+      {
+        "clip": "es-dos",
+        "transcript": "Dos.",
+        "seconds": 0.022772,
+        "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+        "pcmSha256": "74ca94a1a2f317073ee7283fb51de11ec8b38f31a8d59ace20d9cdf2a0bc58e8",
+        "duration": 0.6991875
+      },
+      {
+        "clip": "es-doce",
+        "transcript": "Dorfe.",
+        "seconds": 0.02208,
+        "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+        "pcmSha256": "ceb296891e9b6a03fe51cea3fa1f83697266472d7444bfc2ce76ec4a02ab42be",
+        "duration": 0.73575
+      },
+      {
+        "clip": "es-wrong",
+        "transcript": "Scene talk.",
+        "seconds": 0.022462,
+        "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+        "pcmSha256": "75c51cebb72ba6fcf604d27a7bc115ab4f73c6e1870f0fdbe6faff276d5ecced",
+        "duration": 0.8625625
+      },
+      {
+        "clip": "es-time",
+        "transcript": "Las tres y cuarto.",
+        "seconds": 0.025501,
+        "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+        "pcmSha256": "b9a890804cf1816db7e260b6af446b6d5aa8d72f95c7d53aaafa1890168921db",
+        "duration": 1.4733125
+      },
+      {
+        "clip": "es-moon",
+        "transcript": "No, la luna refleja la luz del sol.",
+        "seconds": 0.026224,
+        "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+        "pcmSha256": "45879aa0e2a3fc063afd3b71b1d66ac0537d909290d15b55b89726c8cd217fcd",
+        "duration": 2.7776875
+      },
+      {
+        "clip": "es-game",
+        "transcript": "Gira la izquierda en la puerta roja.",
+        "seconds": 0.027696,
+        "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+        "pcmSha256": "1e20cf0a3dc6ada0e9e0aed80d1bdb13a02747345fae50db87f3422745f10cc1",
+        "duration": 2.6149375
+      },
+      {
+        "clip": "en-human-seven",
+        "transcript": "Seven.",
+        "seconds": 0.02089,
+        "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+        "pcmSha256": "a42708286799dcfed779ca440bc95c9a3cbef7138c1950fdc0f0e3a89dbdb8cc",
+        "duration": 0.6400625
+      },
+      {
+        "clip": "en-silence",
+        "transcript": "",
+        "seconds": 0.026726,
+        "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+        "pcmSha256": "eec19bc6af0b3b6dfb97a08782c65f4bb3c3203e789a015d2008b0d689ad08be",
+        "duration": 2.0
+      }
+    ]
+  },
+  {
+    "id": "qwen3-asr",
+    "name": "Qwen3-ASR 0.6B · 4-bit",
+    "model": "mlx-community/Qwen3-ASR-0.6B-4bit",
+    "revision": "313d850181767edf09f00a9c289becca70e58cd0",
+    "hardware": "Apple M5 Pro",
+    "runtime": "mlx-audio 0.6.5 / MLX 0.32.4",
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "date": "2026-11-29",
+    "modelBytes": 712778752,
+    "weightsBytes": 708236945,
+    "peakRssBytes": 888569856,
+    "peakMlxBytes": 1486335156,
+    "loadSeconds": 0.554349,
+    "languageHint": true,
+    "protocol": "Independent full clips, 16 kHz mono PCM. Fresh process per model, cached local weights, first clip includes first-inference cost. Decode, resampling and model loading excluded from per-clip time. No transcript prompt, hotwords or earlier clip context.",
+    "results": [
+      {
+        "clip": "en-fifteen",
+        "transcript": "Fifteen.",
+        "seconds": 0.437638,
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "pcmSha256": "19a803a26036ca4dd396af4dd5ae23988502528ad8c7c2f922572e7f4de810e0",
+        "duration": 0.9479375
+      },
+      {
+        "clip": "en-fifty",
+        "transcript": "Fifty.",
+        "seconds": 0.045664,
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "pcmSha256": "772c7bb4701249601372ab2329730ff4958201f81e0bd9c52063a620338192cf",
+        "duration": 0.88325
+      },
+      {
+        "clip": "en-wrong",
+        "transcript": "I.",
+        "seconds": 0.043692,
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "pcmSha256": "6fa94daf22a9c2d50958e6a17b170fafe9b47c4e3513e142516b70150043b128",
+        "duration": 0.8791875
+      },
+      {
+        "clip": "en-time",
+        "transcript": "Quarter past three.",
+        "seconds": 0.063446,
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "pcmSha256": "630362c251cd330881e99d017fe3ce7c4930e1f067806982b24fce147f296ee6",
+        "duration": 1.6195
+      },
+      {
+        "clip": "en-moon",
+        "transcript": "No, the moon reflects sunlight.",
+        "seconds": 0.060792,
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "pcmSha256": "0ed800df12b2bd7305c9917b8ac8c9b21ef697b3fab4708ea161c43a04651607",
+        "duration": 2.5791875
+      },
+      {
+        "clip": "en-game",
+        "transcript": "Turn left at the red gate.",
+        "seconds": 0.060032,
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "pcmSha256": "4070ae8f7248b39284d86de0219a4cac7fe9ec7dd27e3b553408fe06f00fa1dd",
+        "duration": 1.975375
+      },
+      {
+        "clip": "de-vierzehn",
+        "transcript": "Hirsen.",
+        "seconds": 0.048344,
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "pcmSha256": "e744e224ca7b7436e7e1aaa706438cc1e9517911e819a5226dd068dacb6752f5",
+        "duration": 1.0216875
+      },
+      {
+        "clip": "de-vierzig",
+        "transcript": "Hier ist.",
+        "seconds": 0.045498,
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "pcmSha256": "474787eb21cbe9efbdbbded5d8c67ac5a55fc844570d179cf886ac748aa4125b",
+        "duration": 0.987
+      },
+      {
+        "clip": "de-wrong",
+        "transcript": "Denn.",
+        "seconds": 0.045491,
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "pcmSha256": "fc03ca335259732a92fd4cfd60bdc12e21eb0a5c5c473015e0c3ba360708d1bd",
+        "duration": 0.77175
+      },
+      {
+        "clip": "de-time",
+        "transcript": "Hilfe!",
+        "seconds": 0.155719,
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "pcmSha256": "2b0fc6e6773aac5b607853383c6eede6029192a8ae4794df4201cd600adbd708",
+        "duration": 1.129625
+      },
+      {
+        "clip": "de-moon",
+        "transcript": "Nein, der Mond effektiv das Sonnenlicht.",
+        "seconds": 0.076814,
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "pcmSha256": "238c4a94d11d34412305c0d35109edb497c957ed612407a19d01325b30cde6f8",
+        "duration": 3.0263125
+      },
+      {
+        "clip": "de-game",
+        "transcript": "Becommt und dort links ab.",
+        "seconds": 0.065205,
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "pcmSha256": "36c2342b55c3d5858e5d500167fedb3e9b9c2fef9329db4c05c31c58e466e5c4",
+        "duration": 2.1858125
+      },
+      {
+        "clip": "fr-treize",
+        "transcript": "Ouais.",
+        "seconds": 0.045551,
+        "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+        "pcmSha256": "96eb070e81d33b831de5903dbc47230d2960c95038bf90283ccbf7d2aef2cdef",
+        "duration": 0.8366875
+      },
+      {
+        "clip": "fr-seize",
+        "transcript": "Et.",
+        "seconds": 0.043719,
+        "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+        "pcmSha256": "77ae47dcfca908ac77b8b15a68084070ecaefd67b1b343ed84fb1693d93bc567",
+        "duration": 0.759875
+      },
+      {
+        "clip": "fr-wrong",
+        "transcript": "Suck.",
+        "seconds": 0.045119,
+        "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+        "pcmSha256": "4be425cfb2e512b4068e4b363dd9b5260e3c47c804fa660921afbeeffb276eb0",
+        "duration": 0.721125
+      },
+      {
+        "clip": "fr-time",
+        "transcript": "Ou alors on est comme.",
+        "seconds": 0.058341,
+        "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+        "pcmSha256": "6ed4050951da2a8c172d474ce16d6166ce46156e7c0d3cb87169142dd94d46bc",
+        "duration": 1.3679375
+      },
+      {
+        "clip": "fr-moon",
+        "transcript": "La lune ou la lumière du soleil.",
+        "seconds": 0.06731,
+        "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+        "pcmSha256": "b2ceb0bc4442d8b43f1e3e3cd3efeb28fb407956dfff45bc69b772028b7011fb",
+        "duration": 2.7049375
+      },
+      {
+        "clip": "fr-game",
+        "transcript": "Tout la bouche devant la porte rouge.",
+        "seconds": 0.066226,
+        "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+        "pcmSha256": "e85c89683d47d34445b13f39b952d8022c00d59a2461f8ca33a0356ae4137bef",
+        "duration": 2.16425
+      },
+      {
+        "clip": "es-dos",
+        "transcript": "Los.",
+        "seconds": 0.043831,
+        "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+        "pcmSha256": "74ca94a1a2f317073ee7283fb51de11ec8b38f31a8d59ace20d9cdf2a0bc58e8",
+        "duration": 0.6991875
+      },
+      {
+        "clip": "es-doce",
+        "transcript": "¿Cómo se?",
+        "seconds": 0.048095,
+        "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+        "pcmSha256": "ceb296891e9b6a03fe51cea3fa1f83697266472d7444bfc2ce76ec4a02ab42be",
+        "duration": 0.73575
+      },
+      {
+        "clip": "es-wrong",
+        "transcript": "Sin co.",
+        "seconds": 0.045001,
+        "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+        "pcmSha256": "75c51cebb72ba6fcf604d27a7bc115ab4f73c6e1870f0fdbe6faff276d5ecced",
+        "duration": 0.8625625
+      },
+      {
+        "clip": "es-time",
+        "transcript": "Las tres y cuatro.",
+        "seconds": 0.054502,
+        "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+        "pcmSha256": "b9a890804cf1816db7e260b6af446b6d5aa8d72f95c7d53aaafa1890168921db",
+        "duration": 1.4733125
+      },
+      {
+        "clip": "es-moon",
+        "transcript": "No, la luz reflejada luz del sol.",
+        "seconds": 0.071475,
+        "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+        "pcmSha256": "45879aa0e2a3fc063afd3b71b1d66ac0537d909290d15b55b89726c8cd217fcd",
+        "duration": 2.7776875
+      },
+      {
+        "clip": "es-game",
+        "transcript": "Fila a la izquierda en la cuerta rosa.",
+        "seconds": 0.071806,
+        "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+        "pcmSha256": "1e20cf0a3dc6ada0e9e0aed80d1bdb13a02747345fae50db87f3422745f10cc1",
+        "duration": 2.6149375
+      },
+      {
+        "clip": "en-human-seven",
+        "transcript": "Seven.",
+        "seconds": 0.044114,
+        "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+        "pcmSha256": "a42708286799dcfed779ca440bc95c9a3cbef7138c1950fdc0f0e3a89dbdb8cc",
+        "duration": 0.6400625
+      },
+      {
+        "clip": "en-silence",
+        "transcript": "The.",
+        "seconds": 0.049321,
+        "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+        "pcmSha256": "eec19bc6af0b3b6dfb97a08782c65f4bb3c3203e789a015d2008b0d689ad08be",
+        "duration": 2.0
+      }
+    ]
+  },
+  {
+    "id": "nemotron-unified",
+    "name": "Nemotron Unified ASR 0.6B · BF16",
+    "model": "mlx-community/nemotron-labs-unified-asr-0.6b-bf16",
+    "revision": "bd8075b880acf9884ea05570be5152dc81fd6833",
+    "hardware": "Apple M5 Pro",
+    "runtime": "mlx-audio 0.6.5 / MLX 0.32.4",
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "date": "2026-11-29",
+    "modelBytes": 1253890571,
+    "weightsBytes": 1253515955,
+    "peakRssBytes": 2507374592,
+    "peakMlxBytes": 1325658278,
+    "loadSeconds": 0.95588,
+    "languageHint": true,
+    "protocol": "Independent full clips, 16 kHz mono PCM. Fresh process per model, cached local weights, first clip includes first-inference cost. Decode, resampling and model loading excluded from per-clip time. No transcript prompt, hotwords or earlier clip context.",
+    "results": [
+      {
+        "clip": "en-fifteen",
+        "transcript": "15.",
+        "seconds": 0.697827,
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "pcmSha256": "19a803a26036ca4dd396af4dd5ae23988502528ad8c7c2f922572e7f4de810e0",
+        "duration": 0.9479375
+      },
+      {
+        "clip": "en-fifty",
+        "transcript": "50",
+        "seconds": 0.018961,
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "pcmSha256": "772c7bb4701249601372ab2329730ff4958201f81e0bd9c52063a620338192cf",
+        "duration": 0.88325
+      },
+      {
+        "clip": "en-wrong",
+        "transcript": "I",
+        "seconds": 0.018153,
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "pcmSha256": "6fa94daf22a9c2d50958e6a17b170fafe9b47c4e3513e142516b70150043b128",
+        "duration": 0.8791875
+      },
+      {
+        "clip": "en-time",
+        "transcript": "Quarter past three.",
+        "seconds": 0.210306,
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "pcmSha256": "630362c251cd330881e99d017fe3ce7c4930e1f067806982b24fce147f296ee6",
+        "duration": 1.6195
+      },
+      {
+        "clip": "en-moon",
+        "transcript": "No, the moon reflects sunlight.",
+        "seconds": 0.033201,
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "pcmSha256": "0ed800df12b2bd7305c9917b8ac8c9b21ef697b3fab4708ea161c43a04651607",
+        "duration": 2.5791875
+      },
+      {
+        "clip": "en-game",
+        "transcript": "Turn left at the red gate.",
+        "seconds": 0.025252,
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "pcmSha256": "4070ae8f7248b39284d86de0219a4cac7fe9ec7dd27e3b553408fe06f00fa1dd",
+        "duration": 1.975375
+      },
+      {
+        "clip": "de-vierzehn",
+        "transcript": "14.",
+        "seconds": 0.039643,
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "pcmSha256": "e744e224ca7b7436e7e1aaa706438cc1e9517911e819a5226dd068dacb6752f5",
+        "duration": 1.0216875
+      },
+      {
+        "clip": "de-vierzig",
+        "transcript": "Fierzig.",
+        "seconds": 0.018363,
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "pcmSha256": "474787eb21cbe9efbdbbded5d8c67ac5a55fc844570d179cf886ac748aa4125b",
+        "duration": 0.987
+      },
+      {
+        "clip": "de-wrong",
+        "transcript": "",
+        "seconds": 0.015617,
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "pcmSha256": "fc03ca335259732a92fd4cfd60bdc12e21eb0a5c5c473015e0c3ba360708d1bd",
+        "duration": 0.77175
+      },
+      {
+        "clip": "de-time",
+        "transcript": "Half 4",
+        "seconds": 0.020169,
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "pcmSha256": "2b0fc6e6773aac5b607853383c6eede6029192a8ae4794df4201cd600adbd708",
+        "duration": 1.129625
+      },
+      {
+        "clip": "de-moon",
+        "transcript": "Nein, der Mond reflektiert das Sonnenlicht.",
+        "seconds": 0.029987,
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "pcmSha256": "238c4a94d11d34412305c0d35109edb497c957ed612407a19d01325b30cde6f8",
+        "duration": 3.0263125
+      },
+      {
+        "clip": "de-game",
+        "transcript": "Speak important or links up.",
+        "seconds": 0.025106,
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "pcmSha256": "36c2342b55c3d5858e5d500167fedb3e9b9c2fef9329db4c05c31c58e466e5c4",
+        "duration": 2.1858125
+      },
+      {
+        "clip": "fr-treize",
+        "transcript": "When",
+        "seconds": 0.016088,
+        "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+        "pcmSha256": "96eb070e81d33b831de5903dbc47230d2960c95038bf90283ccbf7d2aef2cdef",
+        "duration": 0.8366875
+      },
+      {
+        "clip": "fr-seize",
+        "transcript": "And",
+        "seconds": 0.016247,
+        "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+        "pcmSha256": "77ae47dcfca908ac77b8b15a68084070ecaefd67b1b343ed84fb1693d93bc567",
+        "duration": 0.759875
+      },
+      {
+        "clip": "fr-wrong",
+        "transcript": "Suck",
+        "seconds": 0.016759,
+        "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+        "pcmSha256": "4be425cfb2e512b4068e4b363dd9b5260e3c47c804fa660921afbeeffb276eb0",
+        "duration": 0.721125
+      },
+      {
+        "clip": "fr-time",
+        "transcript": "",
+        "seconds": 0.017119,
+        "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+        "pcmSha256": "6ed4050951da2a8c172d474ce16d6166ce46156e7c0d3cb87169142dd94d46bc",
+        "duration": 1.3679375
+      },
+      {
+        "clip": "fr-moon",
+        "transcript": "No, la lune voit la lumière du soleil.",
+        "seconds": 0.029896,
+        "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+        "pcmSha256": "b2ceb0bc4442d8b43f1e3e3cd3efeb28fb407956dfff45bc69b772028b7011fb",
+        "duration": 2.7049375
+      },
+      {
+        "clip": "fr-game",
+        "transcript": "Tout la gauche devant la porte rouge.",
+        "seconds": 0.0246,
+        "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+        "pcmSha256": "e85c89683d47d34445b13f39b952d8022c00d59a2461f8ca33a0356ae4137bef",
+        "duration": 2.16425
+      },
+      {
+        "clip": "es-dos",
+        "transcript": "",
+        "seconds": 0.015005,
+        "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+        "pcmSha256": "74ca94a1a2f317073ee7283fb51de11ec8b38f31a8d59ace20d9cdf2a0bc58e8",
+        "duration": 0.6991875
+      },
+      {
+        "clip": "es-doce",
+        "transcript": "",
+        "seconds": 0.016238,
+        "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+        "pcmSha256": "ceb296891e9b6a03fe51cea3fa1f83697266472d7444bfc2ce76ec4a02ab42be",
+        "duration": 0.73575
+      },
+      {
+        "clip": "es-wrong",
+        "transcript": "Scene top.",
+        "seconds": 0.018001,
+        "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+        "pcmSha256": "75c51cebb72ba6fcf604d27a7bc115ab4f73c6e1870f0fdbe6faff276d5ecced",
+        "duration": 0.8625625
+      },
+      {
+        "clip": "es-time",
+        "transcript": "Las tres y cuarto.",
+        "seconds": 0.022038,
+        "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+        "pcmSha256": "b9a890804cf1816db7e260b6af446b6d5aa8d72f95c7d53aaafa1890168921db",
+        "duration": 1.4733125
+      },
+      {
+        "clip": "es-moon",
+        "transcript": "No, la luna refleja la luz del sol.",
+        "seconds": 0.028263,
+        "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+        "pcmSha256": "45879aa0e2a3fc063afd3b71b1d66ac0537d909290d15b55b89726c8cd217fcd",
+        "duration": 2.7776875
+      },
+      {
+        "clip": "es-game",
+        "transcript": "Gira la izquierda en la puerta roja.",
+        "seconds": 0.027461,
+        "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+        "pcmSha256": "1e20cf0a3dc6ada0e9e0aed80d1bdb13a02747345fae50db87f3422745f10cc1",
+        "duration": 2.6149375
+      },
+      {
+        "clip": "en-human-seven",
+        "transcript": "",
+        "seconds": 0.01642,
+        "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+        "pcmSha256": "a42708286799dcfed779ca440bc95c9a3cbef7138c1950fdc0f0e3a89dbdb8cc",
+        "duration": 0.6400625
+      },
+      {
+        "clip": "en-silence",
+        "transcript": "",
+        "seconds": 0.020407,
+        "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+        "pcmSha256": "eec19bc6af0b3b6dfb97a08782c65f4bb3c3203e789a015d2008b0d689ad08be",
+        "duration": 2.0
+      }
+    ]
+  }
+]

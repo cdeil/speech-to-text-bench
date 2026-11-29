@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-29",
+  "browser": "chrome",
+  "version": "158.0.8127.37",
+  "hardware": "Apple M5 Pro",
+  "physicalMemoryBytes": 25769803776,
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "runtime": "MediaPipe Tasks Audio 1.2.3, CPU/WASM, unary utterances",
+  "model": "litert-community/parakeet-tdt-0.6b-v3",
+  "revision": "cd95f7bb97fd0757ab1bd6d5eff513cfcd7a2a10",
+  "status": "partial",
+  "parakeet": {
+    "records": [
+      {
+        "id": "en-fifteen",
+        "lang": "en",
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "text": "15",
+        "audioSeconds": 0.947937,
+        "recognitionMs": 1468.7
+      },
+      {
+        "id": "en-fifty",
+        "lang": "en",
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "text": "50.",
+        "audioSeconds": 0.88325,
+        "recognitionMs": 1385.7
+      },
+      {
+        "id": "en-wrong",
+        "lang": "en",
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "text": "I've",
+        "audioSeconds": 0.879188,
+        "recognitionMs": 1377.3
+      },
+      {
+        "id": "en-time",
+        "lang": "en",
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "text": "Quarter past three",
+        "audioSeconds": 1.6195,
+        "recognitionMs": 1416.8
+      },
+      {
+        "id": "en-moon",
+        "lang": "en",
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "text": "No, the moon reflects sunlight.",
+        "audioSeconds": 2.579188,
+        "recognitionMs": 1484.7
+      },
+      {
+        "id": "en-game",
+        "lang": "en",
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "text": "Turn left at the red gate.",
+        "audioSeconds": 1.975375,
+        "recognitionMs": 1462
+      },
+      {
+        "id": "de-vierzehn",
+        "lang": "de",
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "text": "",
+        "audioSeconds": 1.021688,
+        "recognitionMs": 1265.8
+      },
+      {
+        "id": "de-vierzig",
+        "lang": "de",
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "text": "C",
+        "audioSeconds": 0.987,
+        "recognitionMs": 1291.7
+      },
+      {
+        "id": "de-wrong",
+        "lang": "de",
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "text": "",
+        "audioSeconds": 0.77175,
+        "recognitionMs": 1248.6
+      },
+      {
+        "id": "de-time",
+        "lang": "de",
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "text": "Halb here",
+        "audioSeconds": 1.129625,
+        "recognitionMs": 1389.7
+      },
+      {
+        "id": "de-moon",
+        "lang": "de",
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "text": "Nein, der Mond reflektiert das Sonnenlicht.",
+        "audioSeconds": 3.026312,
+        "recognitionMs": 1569.7
+      },
+      {
+        "id": "de-game",
+        "lang": "de",
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "text": "",
+        "audioSeconds": 2.185812,
+        "recognitionMs": 1277.8
+      }
+    ],
+    "stoppedWhile": "fr-treize",
+    "requestedCount": 26,
+    "error": "TargetClosedError: Page.wait_for_function: Target page, context or browser has been closed",
+    "offlineFileReplay": null
+  },
+  "observations": [
+    "Fresh profile. First 12 hashes matched the corpus. The tab closed about 30 seconds after browser launch. Browser shutdown following the error reported exit code 0 and signal null.",
+    "A fresh French-first diagnostic completed fr-treize and later closed on es-game. No Playwright crash event was observed."
+  ],
+  "idleControl": {
+    "procedure": "Fresh Chrome tab opened the local demo and waited 36 seconds without querying Web Speech or loading any speech model.",
+    "status": "page closed",
+    "elapsedSecondsFromBrowserLaunch": 30.65,
+    "browserExitCodeDuringCleanup": 0,
+    "browserExitSignalDuringCleanup": null,
+    "conclusion": "The same closure occurred without running inference. Its underlying cause in the test environment is unknown."
+  }
+}

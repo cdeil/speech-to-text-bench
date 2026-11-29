@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#192824" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Local transcription · Speech to Text Bench</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./live.css" />
+  </head>
+  <body>
+    <header><a class="brand" href="./">Speech to Text Bench</a><a href="./">Comparison bench ↗</a></header>
+    <main>
+      <h1>Local transcription</h1>
+      <p class="intro">
+        Hear a short answer, then see what Parakeet hears. Your browser runs the same multilingual
+        recognizer for English, German, French and Spanish.
+      </p>
+      <section aria-labelledby="model-heading">
+        <h2 id="model-heading">Model</h2>
+        <p>
+          The first load downloads <strong>615 MB</strong> of NVIDIA Parakeet TDT 0.6B v3 weights from
+          Hugging Face and a MediaPipe runtime from jsDelivr. Audio stays on your device. This demo uses
+          prerecorded clips or a file you choose. Firefox 159 completed all 26 test clips on macOS. For the
+          smaller Whisper Tiny model, use the <a href="./#listen">clip inspector</a>.
+        </p>
+        <label class="remember"
+          ><input id="remember" type="checkbox" checked /> Save the model in this browser for reuse</label
+        >
+        <div class="actions">
+          <button id="load" type="button">Download and load model</button
+          ><button id="unload" type="button" class="secondary" hidden>Unload</button
+          ><button id="forget" type="button" class="secondary" hidden>Delete saved model</button>
+        </div>
+        <progress id="progress" max="100" hidden aria-label="Model download progress"></progress>
+        <p role="status" id="status">Model not loaded.</p>
+      </section>
+      <section aria-labelledby="audio-heading">
+        <h2 id="audio-heading">Audio</h2>
+        <label for="clip">Benchmark clip</label
+        ><select id="clip">
+          <option value="">Choose a clip…</option>
+        </select>
+        <label for="file">Or choose a local audio file</label
+        ><input id="file" type="file" accept="audio/*,.flac,.wav,.mp3,.m4a,.ogg,.webm" />
+        <audio id="player" controls preload="none" hidden></audio>
+        <button id="transcribe" type="button" disabled>Transcribe locally</button>
+        <div class="result" aria-live="polite">
+          <strong>Transcript</strong>
+          <p id="transcript">Choose an input and load the model.</p>
+          <p id="timing"></p>
+        </div>
+        <details id="known" hidden>
+          <summary>Benchmark reference</summary>
+          <p id="reference"></p>
+        </details>
+      </section>
+      <footer>
+        NVIDIA Parakeet TDT 0.6B v3, quantized by the LiteRT community. Model weights are CC BY 4.0. Google
+        MediaPipe Tasks Audio 1.2.3 is Apache-2.0.
+        <a
+          href="https://huggingface.co/litert-community/parakeet-tdt-0.6b-v3/tree/cd95f7bb97fd0757ab1bd6d5eff513cfcd7a2a10"
+          >Pinned model</a
+        >
+        ·
+        <a href="https://developers.google.com/edge/mediapipe/solutions/audio/audio_transcriber/index"
+          >Runtime documentation</a
+        >
+        · <a href="https://creativecommons.org/licenses/by/4.0/">Model license</a>
+      </footer>
+    </main>
+    <script type="module" src="./live.js"></script>
+  </body>
+</html>
