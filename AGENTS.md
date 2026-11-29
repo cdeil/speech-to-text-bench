@@ -1,0 +1,3 @@
+# Speech recognition benchmark
+
+Write documentation and interface copy in English. Keep corpus utterances in their recorded language. Run `make setup` in a new checkout and `make check test build` before review. The static site must work under a URL prefix. Keep model weights and regenerated caches outside Git in `SPEECH_TO_TEXT_BENCH_DATA` (default `~/data/speech-to-text-bench`). Only include small audio fixtures with documented provenance and redistribution terms. Preserve the first decoded transcript, including errors and unexpected speech on silence. Label the runtime and hardware for every measurement. This repository stays private until the owner explicitly requests publication.

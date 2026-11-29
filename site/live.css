@@ -1,0 +1,165 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/dm.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Instrument Serif";
+  src: url("./fonts/instrument.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  font:
+    16px/1.55 "DM Sans",
+    Inter,
+    system-ui,
+    sans-serif;
+  color: #192824;
+  background: #f8f7f1;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.2rem max(5vw, 1.25rem);
+  border-bottom: 1px solid #cacfc3;
+}
+a {
+  color: #214c3e;
+  text-underline-offset: 0.18em;
+}
+.brand {
+  font-weight: 750;
+  color: #192824;
+  text-decoration: none;
+}
+main {
+  max-width: 45rem;
+  margin: clamp(2rem, 6vw, 4rem) auto;
+  padding: 0 1.25rem;
+}
+h1,
+h2 {
+  margin: 0 0 0.6rem;
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  line-height: 1.08;
+}
+h1 {
+  font-size: clamp(2.9rem, 8vw, 5.2rem);
+  letter-spacing: -0.055em;
+}
+h2 {
+  font-size: 2.1rem;
+  letter-spacing: -0.025em;
+}
+.intro {
+  font-size: 1.1rem;
+}
+section,
+footer {
+  border-top: 1px solid #c5cec3;
+  margin-top: 1.6rem;
+  padding-top: 1.4rem;
+}
+p {
+  margin: 0.55rem 0 0.9rem;
+}
+label,
+summary {
+  font-weight: 650;
+}
+label:not(.remember) {
+  display: block;
+  margin: 0.75rem 0 0.28rem;
+}
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 480;
+}
+button,
+select,
+input {
+  font: inherit;
+}
+select {
+  max-width: 100%;
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #7e9185;
+  color: #192824;
+  background: white;
+  border-radius: 0.45rem;
+}
+button {
+  background: #1a493c;
+  color: white;
+  border: 1px solid #1a493c;
+  border-radius: 0.45rem;
+  padding: 0.58rem 1rem;
+  cursor: pointer;
+  font-weight: 650;
+}
+.secondary {
+  background: transparent;
+  color: #1a493c;
+}
+button:disabled {
+  opacity: 0.53;
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid #087c60;
+  outline-offset: 3px;
+}
+.actions {
+  margin: 0.8rem 0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+progress,
+audio {
+  display: block;
+  width: 100%;
+  margin: 0.7rem 0;
+  accent-color: #1a493c;
+}
+[hidden] {
+  display: none !important;
+}
+#transcribe {
+  display: block;
+  margin: 0.8rem 0;
+}
+#status,
+#timing,
+footer {
+  font-size: 0.91rem;
+  color: #385044;
+}
+.result {
+  background: #eef0e6;
+  border-left: 3px solid #5d775f;
+  padding: 0.7rem 1rem;
+  margin: 0.9rem 0;
+}
+.result p:last-child {
+  margin-bottom: 0;
+}
+footer {
+  padding-bottom: 2rem;
+}

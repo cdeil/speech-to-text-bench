@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f7f6f0" />
+    <meta
+      name="description"
+      content="Compare speech-to-text models for classroom answers and game controls. Hear the same clips and inspect each recognizer's transcript."
+    />
+    <title>Speech-to-text bench</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <header class="mast">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true">◖ııı◗</span> Speech-to-text bench</a>
+      <nav aria-label="Main navigation">
+        <a href="#compare">Compare</a><a href="#listen">Clips</a><a href="#research">Research</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="kicker"><span class="dot"></span> On-device speech recognition</div>
+          <h1>What did the<br /><em>learner say?</em></h1>
+          <p>
+            Hear a classroom answer or a game command. Compare what local recognizers wrote down, how fast
+            they ran, and what it takes to ship them.
+          </p>
+          <a class="primary" href="#compare">Compare models <span aria-hidden="true">↓</span></a>
+        </div>
+        <article class="feature" aria-label="Featured audio">
+          <div class="feature-head"><span>From the test set</span><span id="feature-lang"></span></div>
+          <p class="feature-context" id="feature-context"></p>
+          <blockquote id="feature-ref">Loading clip…</blockquote>
+          <canvas
+            id="wave"
+            width="800"
+            height="150"
+            aria-label="Waveform of the featured recording"
+          ></canvas>
+          <div class="transport">
+            <button id="play-feature" type="button" disabled>▶ Play clip</button><span id="elapsed"></span
+            ><a href="#listen" id="open-feature">Transcripts ↓</a>
+          </div>
+          <audio id="featured-audio" preload="none"></audio>
+        </article>
+      </section>
+      <p id="status" role="status" aria-live="polite"></p>
+      <section id="guide" class="section">
+        <div class="heading">
+          <div>
+            <div class="kicker">One-minute guide</div>
+            <h2>Choose a route</h2>
+          </div>
+        </div>
+        <div class="guide-grid">
+          <div>
+            <h3>Same model on every platform</h3>
+            <p>
+              Start with multilingual Whisper in whisper.cpp. The project ships web, iOS and Android
+              examples. Test the same converted weights and decoding settings on each target.
+            </p>
+            <a href="https://github.com/ggml-org/whisper.cpp#whispercpp">Runtime and examples ↗</a>
+          </div>
+          <div>
+            <h3>Smallest native app</h3>
+            <p>
+              Use Apple Speech or Android’s on-device recognizer. Let the system manage language packs.
+              Check the learner’s locale and installed assets before offering voice input.
+            </p>
+            <a href="./research_notes/Speech%20recognition%20for%20learning/platforms.html"
+              >Native SDK evidence →</a
+            >
+          </div>
+          <div>
+            <h3>Speech in a browser</h3>
+            <p>
+              Check for a local Web Speech language pack or load a model into the browser. Try a benchmark
+              recording to see the transcript and timing on your machine.
+            </p>
+            <a href="./live.html">Try Parakeet in the browser →</a>
+          </div>
+        </div>
+      </section>
+      <section id="compare" class="section">
+        <div class="heading">
+          <div>
+            <div class="kicker">Measured on the same clips</div>
+            <h2>Model comparison</h2>
+          </div>
+          <div class="score-filters">
+            <label>Language<select id="score-lang"></select></label
+            ><label>Use case<select id="score-case"></select></label>
+          </div>
+        </div>
+        <p id="scope"></p>
+        <div class="bench-grid">
+          <div class="chart-panel">
+            <label for="metric">Compare by</label
+            ><select id="metric">
+              <option value="wer">Word error rate ↓</option>
+              <option value="match">Whole-answer match ↑</option>
+              <option value="rtf">Real-time factor ↓</option>
+              <option value="size">Model size ↓</option>
+              <option value="rss">Process peak memory ↓</option>
+              <option value="load">Model load time ↓</option>
+            </select>
+            <div id="bars" class="bars"></div>
+            <p id="metric-note" class="fine"></p>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <caption>
+                Recognition and footprint
+              </caption>
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>WER</th>
+                  <th>Answer match</th>
+                  <th>RTF</th>
+                  <th>Model size</th>
+                  <th>Peak RSS</th>
+                  <th>Speech on silence</th>
+                </tr>
+              </thead>
+              <tbody id="results"></tbody>
+            </table>
+          </div>
+        </div>
+        <details class="platform-details" open>
+          <summary>Browser and native SDK trials</summary>
+          <p class="fine">
+            These runs used the same recordings on the Mac. Apple had an English pack installed. Its timing
+            includes a fresh analyzer for each file. Browser timing starts after loading and audio decoding.
+          </p>
+          <div class="table-scroll">
+            <table aria-label="Browser and native recognition on the selected clips">
+              <thead>
+                <tr>
+                  <th>Configuration</th>
+                  <th>Tested clips</th>
+                  <th>WER</th>
+                  <th>Answer match</th>
+                  <th>RTF</th>
+                  <th>Speech on silence</th>
+                </tr>
+              </thead>
+              <tbody id="platform-results"></tbody>
+            </table>
+          </div>
+          <p class="fine"><a href="./research/probes/README.html">Device and browser measurements →</a></p>
+        </details>
+        <p class="fine"><a href="./research/method.html">Scoring rules and measurement conditions →</a></p>
+      </section>
+      <section id="listen" class="section">
+        <div class="heading">
+          <div>
+            <div class="kicker">Clip inspector</div>
+            <h2>Listen to the evidence</h2>
+          </div>
+        </div>
+        <div class="inspector">
+          <div class="controls">
+            <label>Spoken language<select id="lang"></select></label
+            ><label>Use case<select id="category"></select></label
+            ><label>Recording<select id="clip"></select></label>
+          </div>
+          <div class="listening">
+            <div>
+              <div class="kicker">Reference transcript</div>
+              <p class="fine" id="context"></p>
+              <blockquote id="reference"></blockquote>
+              <p class="fine" id="clip-meta"></p>
+              <audio controls preload="metadata" id="clip-audio" aria-label="Selected recording"></audio>
+              <p id="accepted" class="fine"></p>
+              <section class="compact" aria-label="Live browser recognition" id="browser">
+                <h3>Try Whisper Tiny here</h3>
+                <p class="fine">
+                  The first run downloads 41 MB of weights plus the web runtime. The selected clip is
+                  transcribed on your device.
+                </p>
+                <button type="button" id="compact-start">Transcribe this clip</button>
+                <button type="button" id="compact-cancel" hidden>Cancel</button>
+                <p class="fine" role="status" id="compact-status"></p>
+              </section>
+            </div>
+            <div>
+              <div class="kicker">Recognized speech</div>
+              <div id="transcripts"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="research" class="section">
+        <div class="heading">
+          <div>
+            <div class="kicker">Go deeper</div>
+            <h2>Research notebook</h2>
+          </div>
+        </div>
+        <div class="notes-grid">
+          <div>
+            <h3>Field guide</h3>
+            <ul>
+              <li>
+                <a href="./reports/Speech%20recognition%20for%20learning.html"
+                  >Speech recognition for learning</a
+                >
+              </li>
+              <li>
+                <a href="./research_notes/Speech%20recognition%20for%20learning/platforms.html"
+                  >Browser and native SDKs</a
+                >
+              </li>
+              <li>
+                <a href="./research_notes/Speech%20recognition%20for%20learning/models.html"
+                  >Model and license comparison</a
+                >
+              </li>
+              <li>
+                <a href="./research_notes/Speech%20recognition%20for%20learning/child-speech.html"
+                  >Evidence for children’s speech</a
+                >
+              </li>
+              <li><a href="./research/corpus.html">Corpus and recording credits</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Deep research prompts</h3>
+            <ul>
+              <li><a href="./research/prompts/01-models.html">Find current open models</a></li>
+              <li><a href="./research/prompts/02-platforms.html">Check browser and native SDKs</a></li>
+              <li><a href="./research/prompts/03-classroom.html">Evaluate classroom and game speech</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="https://github.com/cdeil/speech-to-text-bench">Repository ↗</a
+      ><a href="https://christophdeil.com/text-to-speech-bench/">Sister project · Text-to-speech bench ↗</a>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-29",
+  "hardware": "Apple M5 Pro",
+  "physicalMemoryBytes": 25769803776,
+  "method": "Fresh browser profiles on localhost. No microphone, model installation, recognition start, or permission request.",
+  "browsers": [
+    {
+      "browser": "chrome",
+      "version": "158.0.8127.37",
+      "system": "macOS-27.2.1-arm64-arm-64bit",
+      "webSpeech": {
+        "constructor": "SpeechRecognition",
+        "processLocally": true,
+        "availableMethod": true,
+        "installMethod": true,
+        "locales": {
+          "en-US": "downloadable",
+          "de-DE": "downloadable",
+          "fr-FR": "downloadable",
+          "es-ES": "downloadable"
+        }
+      }
+    },
+    {
+      "browser": "webkit",
+      "version": "27.2",
+      "system": "macOS-27.2.1-arm64-arm-64bit",
+      "webSpeech": {
+        "constructor": "webkitSpeechRecognition",
+        "processLocally": false,
+        "availableMethod": false,
+        "installMethod": false,
+        "locales": {}
+      }
+    },
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "system": "macOS-27.2.1-arm64-arm-64bit",
+      "webSpeech": {
+        "constructor": null,
+        "processLocally": false,
+        "availableMethod": false,
+        "installMethod": false,
+        "locales": {}
+      }
+    }
+  ]
+}

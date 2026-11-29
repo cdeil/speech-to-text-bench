@@ -1,0 +1,241 @@
+{
+  "browser": "firefox",
+  "version": "159.0",
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "webSpeech": {
+    "constructor": null,
+    "processLocally": false,
+    "availableMethod": false,
+    "installMethod": false,
+    "locales": {}
+  },
+  "parakeet": {
+    "loadMs": 14780,
+    "modelCached": true,
+    "records": [
+      {
+        "id": "en-fifteen",
+        "lang": "en",
+        "audioSha256": "fea38dbf6f3dfedfca240574cf3fdd9346149ab55ec85734234b89b2443d501f",
+        "text": "15",
+        "audioSeconds": 0.947937,
+        "recognitionMs": 1563
+      },
+      {
+        "id": "en-fifty",
+        "lang": "en",
+        "audioSha256": "c438b8dead3f56eea8088f619308ba266d0bcd6a7fbd13878ecf9f3d81adffcc",
+        "text": "50.",
+        "audioSeconds": 0.88325,
+        "recognitionMs": 1501
+      },
+      {
+        "id": "en-wrong",
+        "lang": "en",
+        "audioSha256": "ae42669cf4bb0e0b536d341e6342f23b7e1a46d4c959248a18a75334f7e33ec0",
+        "text": "I",
+        "audioSeconds": 0.879188,
+        "recognitionMs": 1426
+      },
+      {
+        "id": "en-time",
+        "lang": "en",
+        "audioSha256": "3c5c1076e82cf48a365eef78c967fd121275ae5445c64d42f58b24a755b77073",
+        "text": "Quarter past three",
+        "audioSeconds": 1.6195,
+        "recognitionMs": 1626
+      },
+      {
+        "id": "en-moon",
+        "lang": "en",
+        "audioSha256": "bb595ec1950076b2d26b04bf93ff0b4e3f37f510be30df4fa4d3b2c2142d2fdf",
+        "text": "No, the moon reflects sunlight.",
+        "audioSeconds": 2.579188,
+        "recognitionMs": 1670
+      },
+      {
+        "id": "en-game",
+        "lang": "en",
+        "audioSha256": "786936a3b2f1288bae15380994a7246ff6c6a43d7856305b797b304773259672",
+        "text": "Turn left at the red gate.",
+        "audioSeconds": 1.975375,
+        "recognitionMs": 1629
+      },
+      {
+        "id": "de-vierzehn",
+        "lang": "de",
+        "audioSha256": "674ad61d66a9642939c23fd5229cc80f87dd96174fe2a51024fea755ba3bdc22",
+        "text": "4 sin",
+        "audioSeconds": 1.021688,
+        "recognitionMs": 1549
+      },
+      {
+        "id": "de-vierzig",
+        "lang": "de",
+        "audioSha256": "7afd192cc67be4a01a591d9a2c8ec6bbbdbd8438e10b11e0ee05a14e8f6d5a49",
+        "text": "C",
+        "audioSeconds": 0.987,
+        "recognitionMs": 1442
+      },
+      {
+        "id": "de-wrong",
+        "lang": "de",
+        "audioSha256": "172356c071d3dbaed7b7d2b0072b7946a338aa583ea5533cc4b79e291add4a7a",
+        "text": "",
+        "audioSeconds": 0.77175,
+        "recognitionMs": 1399
+      },
+      {
+        "id": "de-time",
+        "lang": "de",
+        "audioSha256": "708a8a7f8ed5884e1e68b04f990d6baa419b56e4ef91a16dc59081760dae09f2",
+        "text": "Halb here",
+        "audioSeconds": 1.129625,
+        "recognitionMs": 1561
+      },
+      {
+        "id": "de-moon",
+        "lang": "de",
+        "audioSha256": "5587955d8bde1b77ab56f3477f612bfb6056a73ca85c875c0371551a3595cec3",
+        "text": "Nein, der Mond reflektiert das Sonnenlicht.",
+        "audioSeconds": 3.026312,
+        "recognitionMs": 1746
+      },
+      {
+        "id": "de-game",
+        "lang": "de",
+        "audioSha256": "6650ef88e86983df8b085531d7dec62466cce79210fdb96b9eda1737784a9478",
+        "text": "",
+        "audioSeconds": 2.185812,
+        "recognitionMs": 1415
+      },
+      {
+        "id": "fr-treize",
+        "lang": "fr",
+        "audioSha256": "654d2044b07e533486b782bf9df03acb00a459e9643ebcd957c17a25f26f3bd2",
+        "text": "",
+        "audioSeconds": 0.836688,
+        "recognitionMs": 1410
+      },
+      {
+        "id": "fr-seize",
+        "lang": "fr",
+        "audioSha256": "4f3cd21471e27d28f44c7c4fbe51a2221c22f93404ee2a2fabcfa7cea8ba1deb",
+        "text": "And",
+        "audioSeconds": 0.759875,
+        "recognitionMs": 1471
+      },
+      {
+        "id": "fr-wrong",
+        "lang": "fr",
+        "audioSha256": "1b6973129abf4a5e47e601f5850114bf7cb7b071dacae114e7c2f912c4fbd645",
+        "text": "",
+        "audioSeconds": 0.721125,
+        "recognitionMs": 1412
+      },
+      {
+        "id": "fr-time",
+        "lang": "fr",
+        "audioSha256": "518410d1c7aa38b1b871d84020762aec0be16e33af33b58d5cb7bf36322e2fb4",
+        "text": "Wather the calm",
+        "audioSeconds": 1.367938,
+        "recognitionMs": 1582
+      },
+      {
+        "id": "fr-moon",
+        "lang": "fr",
+        "audioSha256": "ddb17565dc30332677500032c8519e9cb45f7ea60ba10ce59dc223741c184fff",
+        "text": "Non, la lune envoie la lumière du soleil.",
+        "audioSeconds": 2.704938,
+        "recognitionMs": 1771
+      },
+      {
+        "id": "fr-game",
+        "lang": "fr",
+        "audioSha256": "518b1555df3ac9e7c89fe68a188eca07ce56dca8b0f2d0c862b3be7adc89d345",
+        "text": "Tout la bosse devant la porte à rouge",
+        "audioSeconds": 2.16425,
+        "recognitionMs": 1689
+      },
+      {
+        "id": "es-dos",
+        "lang": "es",
+        "audioSha256": "96bc60553b26e71bfedae3c0498acbaf54fd3e10d70a0d4693df881b92e090d5",
+        "text": "",
+        "audioSeconds": 0.699187,
+        "recognitionMs": 1411
+      },
+      {
+        "id": "es-doce",
+        "lang": "es",
+        "audioSha256": "83136c9b93ec8205e7a410d83bc41d740b5a8ca7be7fdd76d81985a1e1a9f06f",
+        "text": "",
+        "audioSeconds": 0.73575,
+        "recognitionMs": 1411
+      },
+      {
+        "id": "es-wrong",
+        "lang": "es",
+        "audioSha256": "e85e2b67bb2a4f582c442f99fcf85f146f39966e49074259713a74ed4064824c",
+        "text": "",
+        "audioSeconds": 0.862563,
+        "recognitionMs": 1539
+      },
+      {
+        "id": "es-time",
+        "lang": "es",
+        "audioSha256": "42cf658297f267039136d13f47fd25a221e75e679a574e3b7efe855854a9d413",
+        "text": "Las tres y cuarto.",
+        "audioSeconds": 1.473313,
+        "recognitionMs": 1706
+      },
+      {
+        "id": "es-moon",
+        "lang": "es",
+        "audioSha256": "1323ba3ef93eee43a02efcd616f2276ca9ee065379500ee847cd49834bfa17df",
+        "text": "No, la luna refleja la luz del sol.",
+        "audioSeconds": 2.777687,
+        "recognitionMs": 1691
+      },
+      {
+        "id": "es-game",
+        "lang": "es",
+        "audioSha256": "04b7f09c904feb2ad1198085a52b8ad05d9abbedc803d5e5027d29e51adc52d8",
+        "text": "Gira a la izquierda en la puerta roja",
+        "audioSeconds": 2.614937,
+        "recognitionMs": 1673
+      },
+      {
+        "id": "en-human-seven",
+        "lang": "en",
+        "audioSha256": "0838f6d28bee7041c854f118b14b2ed894926c61b65e2a70b84459c3908ac3ca",
+        "text": "Seven,",
+        "audioSeconds": 0.640062,
+        "recognitionMs": 1495
+      },
+      {
+        "id": "en-silence",
+        "lang": "en",
+        "audioSha256": "b1e46e6539a247ef2e899f5fe3be9c342e87023d2ffd43879ba9b0d3c282e4d7",
+        "text": "",
+        "audioSeconds": 2,
+        "recognitionMs": 0
+      }
+    ],
+    "offlineFileReplay": {
+      "id": "de-vierzehn",
+      "text": "4 sin",
+      "audioSeconds": 1.021688,
+      "recognitionMs": 1545
+    },
+    "externalRequestsDuringTranscription": 0
+  },
+  "date": "2026-11-29",
+  "hardware": "Apple M5 Pro",
+  "physicalMemoryBytes": 25769803776,
+  "runtime": "MediaPipe Tasks Audio 1.2.3, CPU/WASM, unary utterances",
+  "model": "litert-community/parakeet-tdt-0.6b-v3",
+  "revision": "cd95f7bb97fd0757ab1bd6d5eff513cfcd7a2a10",
+  "modelBytes": 614588752,
+  "sdkUncompressedBytes": 22378889
+}

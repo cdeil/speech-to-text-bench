@@ -1,0 +1,34 @@
+{
+  "locales" : [
+    {
+      "dictationEquivalent" : "en-US",
+      "dictationInstalled" : true,
+      "locale" : "en-US",
+      "speechEquivalent" : "en-US",
+      "speechInstalled" : true
+    },
+    {
+      "dictationEquivalent" : "de-DE",
+      "dictationInstalled" : false,
+      "locale" : "de-DE",
+      "speechEquivalent" : "de-DE",
+      "speechInstalled" : false
+    },
+    {
+      "dictationEquivalent" : "fr-FR",
+      "dictationInstalled" : false,
+      "locale" : "fr-FR",
+      "speechEquivalent" : "fr-FR",
+      "speechInstalled" : false
+    },
+    {
+      "dictationEquivalent" : "es-ES",
+      "dictationInstalled" : false,
+      "locale" : "es-ES",
+      "speechEquivalent" : "es-ES",
+      "speechInstalled" : false
+    }
+  ],
+  "speechTranscriberAvailable" : true,
+  "system" : "Version 27.2.1 (Build 26B131)"
+}
