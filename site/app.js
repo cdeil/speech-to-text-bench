@@ -1,3 +1,4 @@
+import { axes, compareModels, desktopPicks, setupRoutes } from "./dashboard.js";
 import { compactDemo } from "./compact.js";
 import { aggregate, scoreClip } from "./metrics.js";
 
@@ -11,8 +12,6 @@ const languages = {
 };
 const cases = { basics: "Basics", education: "Education", game: "Game", control: "Control" };
 const pct = (value) => (value == null ? "—" : (100 * value).toFixed(1) + "%");
-const mem = (bytes) =>
-  bytes == null ? "—" : (bytes / 1e6).toLocaleString("en", { maximumFractionDigits: 0 }) + " MB";
 const fixed = (num, decimals) => (num == null ? "—" : num.toFixed(decimals));
 function options(select, entries, preferred) {
   select.replaceChildren(...entries.map(([value, label]) => new Option(label, value)));
@@ -29,8 +28,22 @@ async function json(name) {
   return response.json();
 }
 async function start() {
-  const [corpus, runs, waves, platformRuns] = await Promise.all(
-    ["corpus", "runs", "waveforms", "platform-runs"].map(json),
+  setupRoutes();
+  const [corpus, runs, platformRuns] = await Promise.all(["corpus", "runs", "platform-runs"].map(json));
+  const metrics = [
+    ...axes,
+    { key: "load", label: "Load time", unit: " s", digits: 2 },
+    { key: "silence", label: "Speech on silence", unit: "%", digits: 0 },
+  ];
+  options(
+    $("measure"),
+    metrics.map((m) => [m.key, m.label]),
+    "wer",
+  );
+  options(
+    $("highlight"),
+    runs.map((r) => [r.id, r.name]),
+    "whisper-turbo",
   );
   const languageList = Object.entries(languages).filter(([code]) => corpus.some((c) => c.lang === code));
   options($("lang"), languageList, "en");
@@ -44,58 +57,38 @@ async function start() {
     );
     const scores = runs.map((run) => ({ run, m: aggregate(run, selected) }));
     const summary = scores[0].m;
-    $("scope").textContent =
+    $("scope-count").textContent =
       summary.spoken +
-      " spoken recordings · " +
+      " spoken · " +
       summary.words +
       " reference words · " +
       summary.controls +
-      " silence control" +
-      (summary.controls === 1 ? "" : "s") +
-      " · " +
-      runs[0].hardware +
-      ". This small fixture set has no recordings of children.";
-    $("results").replaceChildren();
-    const charts = [];
-    const metric = $("metric").value;
-    const format = {
-      wer: pct,
-      match: pct,
-      rtf: (n) => fixed(n, 3) + "×",
-      size: mem,
-      rss: mem,
-      load: (n) => fixed(n, 2) + " s",
-    }[metric];
-    for (const { run, m } of scores) {
-      const tr = document.createElement("tr");
-      const header = node("th", run.name);
-      header.scope = "row";
-      tr.append(header);
-      for (const value of [
-        pct(m.wer),
-        m.spoken ? m.matches + "/" + m.spoken : "—",
-        fixed(m.rtf, 3),
-        mem(run.modelBytes),
-        mem(run.peakRssBytes),
-        m.controls ? m.falseAccepts + "/" + m.controls : "—",
-      ])
-        tr.append(node("td", value));
-      $("results").append(tr);
-      const value = {
-        wer: m.wer,
-        match: m.match,
-        rtf: m.rtf,
-        size: run.modelBytes,
-        rss: run.peakRssBytes,
-        load: run.loadSeconds,
-      }[metric];
-      charts.push({ value, name: run.name });
-    }
+      " silence.";
+    const rows = scores.map(({ run, m }) => ({
+      id: run.id,
+      name: run.name,
+      wer: m.wer == null ? null : 100 * m.wer,
+      exact: m.match == null ? null : 100 * m.match,
+      rtf: m.rtf,
+      ram: run.peakRssBytes == null ? null : run.peakRssBytes / 1e9,
+      bytes: run.modelBytes == null ? null : run.modelBytes / 1e6,
+      load: run.loadSeconds,
+      silence: m.controls ? (100 * m.falseAccepts) / m.controls : null,
+    }));
+    const metric = metrics.find((m) => m.key === $("measure").value);
+    const onSelect = (id) => {
+      $("highlight").value = id;
+      compare();
+    };
+    compareModels(rows, metric, $("highlight").value, onSelect);
+    desktopPicks(rows, metric);
     $("platform-results").replaceChildren();
     for (const run of platformRuns) {
       const ids = new Set(run.results.map((r) => r.clip));
       const tested = selected.filter((c) => ids.has(c.id));
       const m = aggregate(run, tested);
+      const route = $("wer-" + run.id);
+      if (route) route.textContent = m.wer == null ? "" : pct(m.wer) + " WER · ";
       const row = node("tr", "");
       const title = node("th", run.name);
       title.scope = "row";
@@ -110,36 +103,9 @@ async function start() {
         row.append(node("td", value));
       $("platform-results").append(row);
     }
-    charts.sort(
-      (a, b) =>
-        (a.value === null) - (b.value === null) || (metric === "match" ? -1 : 1) * (a.value - b.value),
-    );
-    const max = Math.max(0.000001, ...charts.map((r) => r.value ?? 0), metric === "match" ? 1 : 0);
-    $("bars").replaceChildren();
-    for (const { value, name } of charts) {
-      const row = node("div", "");
-      row.className = "bar";
-      const label = node("div", "");
-      label.append(node("span", name), node("strong", value == null ? "—" : format(value)));
-      const track = node("div", "");
-      track.className = "track";
-      const fill = node("div", "");
-      fill.className = "fill";
-      fill.style.width = (100 * (value ?? 0)) / max + "%";
-      track.append(fill);
-      row.append(label, track);
-      $("bars").append(row);
-    }
-    $("metric-note").textContent = {
-      wer: "Total word edits divided by reference words. Silence is scored separately. Lower is better.",
-      match: "Share of spoken clips matching the full reference or a listed alternative. Higher is better.",
-      rtf: "Total decode time divided by total audio time. Below 1× means faster than playback.",
-      size: "Complete model files on disk for these exact conversions, in decimal megabytes.",
-      rss: "Peak resident memory of the measured process. The runtime and model both contribute.",
-      load: "Model initialization in a fresh process with downloaded weights. Files may be in the OS cache.",
-    }[metric];
   }
-  $("metric").onchange = compare;
+  $("measure").onchange = compare;
+  $("highlight").onchange = compare;
   $("score-lang").onchange = compare;
   $("score-case").onchange = compare;
   compare();
@@ -197,55 +163,6 @@ async function start() {
   $("category").onchange = () => chooseClip();
   $("clip").onchange = showClip;
   chooseCategory("basics");
-  const featured = corpus.find((c) => c.lang === "de" && c.category === "education") ?? corpus[0];
-  $("feature-context").textContent = featured.context ?? "";
-  $("feature-context").lang = featured.lang;
-  $("feature-ref").textContent = "“" + featured.reference + "”";
-  $("feature-ref").lang = featured.lang;
-  $("feature-lang").textContent = languages[featured.lang] + " · " + cases[featured.category];
-  const player = $("featured-audio");
-  player.src = featured.audio;
-  const button = $("play-feature");
-  button.disabled = false;
-  const peaks = waves[featured.id];
-  const peakMax = Math.max(...peaks, 0.001);
-  const canvas = $("wave");
-  const ctx = canvas.getContext("2d");
-  function paint() {
-    const fraction = player.currentTime / featured.seconds;
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    peaks.forEach((peak, i) => {
-      const step = canvas.width / peaks.length,
-        h = Math.max(3, (peak / peakMax) * (canvas.height - 10));
-      ctx.fillStyle = i / peaks.length < fraction ? "#112f28" : "#527858";
-      ctx.fillRect(i * step, (canvas.height - h) / 2, Math.max(1, step - 2), h);
-    });
-    $("elapsed").textContent =
-      (player.currentTime || 0).toFixed(1) + " / " + featured.seconds.toFixed(1) + " s";
-  }
-  button.onclick = async () => {
-    if (player.paused) {
-      try {
-        await player.play();
-      } catch {
-        $("status").textContent = "Audio could not play on this device.";
-      }
-    } else player.pause();
-  };
-  player.onplay = () => {
-    $("clip-audio").pause();
-    button.textContent = "Ⅱ Pause";
-  };
-  player.onpause = () => {
-    button.textContent = "▶ Play clip";
-  };
-  $("clip-audio").onplay = () => player.pause();
-  player.ontimeupdate = paint;
-  paint();
-  $("open-feature").onclick = () => {
-    $("lang").value = featured.lang;
-    chooseCategory(featured.category, featured.id);
-  };
 }
 start().catch((error) => {
   $("status").textContent = "Benchmark data could not load. " + error.message;

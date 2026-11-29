@@ -15,7 +15,6 @@ const byId = new Map(clips.map((c) => [c.id, c]));
 const paths = new Set(clips.map((c) => c.audio));
 if (!clips.length || byId.size !== clips.length || paths.size !== clips.length)
   throw new Error("Empty or duplicate corpus entries");
-const waves = {};
 for (const clip of clips) {
   if (
     !/^audio\/[a-z0-9-]+\.flac$/.test(clip.audio) ||
@@ -47,13 +46,6 @@ for (const clip of clips) {
   const count = bytes.length / 4;
   if (Math.abs(count / 16000 - clip.seconds) > 0.001 || count === 0)
     throw new Error("Wrong clip duration: " + clip.id);
-  const bins = 96;
-  waves[clip.id] = Array.from({ length: bins }, (_, n) => {
-    let peak = 0;
-    for (let i = Math.floor((n * count) / bins); i < Math.floor(((n + 1) * count) / bins); i++)
-      peak = Math.max(peak, Math.abs(bytes.readFloatLE(i * 4)));
-    return Number(peak.toFixed(3));
-  });
 }
 for (const name of await readdir("site/audio"))
   if (name.endsWith(".flac") && !paths.has("audio/" + name)) throw new Error("Unlisted recording: " + name);
@@ -83,7 +75,6 @@ for (const run of runs) {
     pcmByClip.set(row.clip, row.pcmSha256);
   }
 }
-await writeFile(path.join(dist, "data/waveforms.json"), JSON.stringify(waves));
 
 // Normalize platform-specific evidence for side-by-side inspection. Keep the raw reports intact.
 const probe = async (name) =>
@@ -91,8 +82,9 @@ const probe = async (name) =>
 const apple = await probe("apple-transcripts");
 const compact = await probe("whisper-tiny-web");
 const platformRuns = [
-  { name: "Whisper Tiny q8 · Chrome", results: compact.results },
+  { id: "whisper-chrome", name: "Whisper Tiny q8 · Chrome", results: compact.results },
   {
+    id: "apple-macos",
     name: "Apple SpeechTranscriber · macOS",
     results: apple.rows.map((r) => ({
       clip: r.id,
@@ -110,6 +102,7 @@ for (const file of (await readdir("research/probes"))
   if (!report.parakeet?.records || report.parakeet.records.length !== clips.length) continue;
   const browser = report.browser[0].toUpperCase() + report.browser.slice(1);
   platformRuns.push({
+    id: "parakeet-" + report.browser.toLowerCase(),
     name: "Parakeet int8 · " + browser,
     results: report.parakeet.records.map((r) => ({
       clip: r.id,
